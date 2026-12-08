@@ -2,7 +2,7 @@
 
 L-BFGS with a smoothness penalty tends to leave **waves** in a trajectory: after the string escapes an obstacle through a hard SDF penalty it keeps a sharp angle, and the angle relaxes over hundreds or thousands of iterations. This repository holds a study note about that effect and about one remedy, using the exact smoothness Hessian (plus a ridge, scaled by the secant factor $\gamma$) as the initial matrix of L-BFGS:
 
-$$H_0=\gamma\,(H_s+\rho I)^{-1}.$$
+$$H_0=\gamma (H_s+\rho I)^{-1}.$$
 
 **Read the note: [NOTE.md](NOTE.md)** (derivations, analysis, experiments, failure modes).
 
