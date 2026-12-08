@@ -1,0 +1,56 @@
+{
+ "1": {
+  "plain": null,
+  "proposed": {
+   "iters": 103,
+   "evals": 492,
+   "sdf": 77024,
+   "ms": 53.08122900001422
+  }
+ },
+ "2": {
+  "plain": null,
+  "proposed": {
+   "iters": 86,
+   "evals": 429,
+   "sdf": 65482,
+   "ms": 44.95706800000221
+  }
+ },
+ "4": {
+  "plain": null,
+  "proposed": {
+   "iters": 66,
+   "evals": 279,
+   "sdf": 47270,
+   "ms": 32.687113000008594
+  }
+ },
+ "8": {
+  "plain": null,
+  "proposed": {
+   "iters": 35,
+   "evals": 171,
+   "sdf": 27086,
+   "ms": 19.405960000000277
+  }
+ },
+ "16": {
+  "plain": null,
+  "proposed": {
+   "iters": 58,
+   "evals": 253,
+   "sdf": 42746,
+   "ms": 31.97215000000142
+  }
+ },
+ "32": {
+  "plain": null,
+  "proposed": {
+   "iters": 56,
+   "evals": 238,
+   "sdf": 40484,
+   "ms": 30.882555999994565
+  }
+ }
+}

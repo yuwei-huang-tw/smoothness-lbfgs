@@ -1,0 +1,3692 @@
+{
+ "0": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 23,
+    "evals": 4320,
+    "sdf": 1243984,
+    "ms": 687.1362769999934
+   },
+   "final_ratio": 0.9999999999999357,
+   "folds": 0,
+   "turn": 62.53495994740974,
+   "total_iters": 28
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 42,
+    "evals": 4222,
+    "sdf": 1214404,
+    "ms": 467.55132300000923
+   },
+   "final_ratio": 0.9999999999999372,
+   "folds": 0,
+   "turn": 29.47035981235472,
+   "total_iters": 46
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 87,
+    "evals": 399,
+    "sdf": 63742,
+    "ms": 80.90674499999295
+   },
+   "final_ratio": 1.0000000021843434,
+   "folds": 0,
+   "turn": 4.7607095569096005,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 33,
+    "evals": 213,
+    "sdf": 53882,
+    "ms": 46.57980399998962
+   },
+   "final_ratio": 1.0000000000037816,
+   "folds": 0,
+   "turn": 3.101666874300587,
+   "total_iters": 37
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 18,
+    "evals": 126,
+    "sdf": 32132,
+    "ms": 29.150258000001372
+   },
+   "final_ratio": 1.0000000000008276,
+   "folds": 0,
+   "turn": 4.643857505319315,
+   "total_iters": 22
+  }
+ },
+ "1": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 39,
+    "evals": 11024,
+    "sdf": 3182576,
+    "ms": 1430.091638999997
+   },
+   "final_ratio": 0.99999999999998,
+   "folds": 2,
+   "turn": 118.06336431429382,
+   "total_iters": 50
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 86,
+    "evals": 7188,
+    "sdf": 2064336,
+    "ms": 818.998439000012
+   },
+   "final_ratio": 1.000000000000109,
+   "folds": 4,
+   "turn": 176.06215538679535,
+   "total_iters": 93
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 67,
+    "evals": 309,
+    "sdf": 49706,
+    "ms": 56.39533100000449
+   },
+   "final_ratio": 1.0000000267162408,
+   "folds": 0,
+   "turn": 4.3149180624187915,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 33,
+    "evals": 180,
+    "sdf": 44312,
+    "ms": 39.04655100001264
+   },
+   "final_ratio": 1.0000000000000064,
+   "folds": 0,
+   "turn": 1.8649840607002266,
+   "total_iters": 39
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 33,
+    "evals": 180,
+    "sdf": 44312,
+    "ms": 39.04655100001264
+   },
+   "final_ratio": 1.0000000000000064,
+   "folds": 0,
+   "turn": 1.8649840607002266,
+   "total_iters": 39
+  }
+ },
+ "2": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 20,
+    "evals": 4946,
+    "sdf": 1429236,
+    "ms": 586.5094119999981
+   },
+   "final_ratio": 0.9999999999999838,
+   "folds": 0,
+   "turn": 47.97175801836464,
+   "total_iters": 26
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 53,
+    "evals": 6246,
+    "sdf": 1799044,
+    "ms": 740.3541460000014
+   },
+   "final_ratio": 0.9999999999999901,
+   "folds": 0,
+   "turn": 21.269090977628334,
+   "total_iters": 57
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 40,
+    "evals": 188,
+    "sdf": 30624,
+    "ms": 28.319416000002207
+   },
+   "final_ratio": 1.0000000292386653,
+   "folds": 0,
+   "turn": 3.0841497808505287,
+   "total_iters": 84
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 27,
+    "evals": 136,
+    "sdf": 32944,
+    "ms": 17.10613200000921
+   },
+   "final_ratio": 0.9999999999999862,
+   "folds": 0,
+   "turn": 1.0256294152500447,
+   "total_iters": 32
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 27,
+    "evals": 136,
+    "sdf": 32944,
+    "ms": 17.10613200000921
+   },
+   "final_ratio": 0.9999999999999862,
+   "folds": 0,
+   "turn": 1.0256294152500447,
+   "total_iters": 32
+  }
+ },
+ "3": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 17,
+    "evals": 3860,
+    "sdf": 1114992,
+    "ms": 436.1952969999976
+   },
+   "final_ratio": 0.9999999999998969,
+   "folds": 0,
+   "turn": 33.46500134417174,
+   "total_iters": 21
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 19,
+    "evals": 4366,
+    "sdf": 1261732,
+    "ms": 521.4446240000115
+   },
+   "final_ratio": 1.0000000011872898,
+   "folds": 0,
+   "turn": 33.46500134417174,
+   "total_iters": 22
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 47,
+    "evals": 256,
+    "sdf": 37352,
+    "ms": 52.12462100000437
+   },
+   "final_ratio": 1.000000115866149,
+   "folds": 0,
+   "turn": 2.621845555521581,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 16,
+    "evals": 94,
+    "sdf": 23316,
+    "ms": 12.785778999997888
+   },
+   "final_ratio": 0.9999999999997599,
+   "folds": 0,
+   "turn": 0.5102866175234776,
+   "total_iters": 18
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 16,
+    "evals": 94,
+    "sdf": 23316,
+    "ms": 12.785778999997888
+   },
+   "final_ratio": 0.9999999999997599,
+   "folds": 0,
+   "turn": 0.5102866175234776,
+   "total_iters": 18
+  }
+ },
+ "4": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 52,
+    "evals": 9200,
+    "sdf": 2648976,
+    "ms": 1062.7438239999947
+   },
+   "final_ratio": 0.999999999999917,
+   "folds": 8,
+   "turn": 178.79880497425708,
+   "total_iters": 60
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 117,
+    "evals": 8285,
+    "sdf": 2375738,
+    "ms": 1291.0511060000117
+   },
+   "final_ratio": 1.000000000089938,
+   "folds": 10,
+   "turn": 179.95231183455135,
+   "total_iters": 123
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 138,
+    "evals": 605,
+    "sdf": 100282,
+    "ms": 138.08497700000544
+   },
+   "final_ratio": 1.0000000003608016,
+   "folds": 2,
+   "turn": 10.481068045096416,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 69,
+    "evals": 453,
+    "sdf": 115130,
+    "ms": 57.65738499999884
+   },
+   "final_ratio": 0.9999999999999241,
+   "folds": 0,
+   "turn": 5.824557387932817,
+   "total_iters": 83
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 69,
+    "evals": 453,
+    "sdf": 115130,
+    "ms": 57.65738499999884
+   },
+   "final_ratio": 0.9999999999999241,
+   "folds": 0,
+   "turn": 5.824557387932817,
+   "total_iters": 83
+  }
+ },
+ "5": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 18,
+    "evals": 2132,
+    "sdf": 613408,
+    "ms": 218.35847399999864
+   },
+   "final_ratio": 0.9999999999999977,
+   "folds": 5,
+   "turn": 178.81636557894166,
+   "total_iters": 23
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 23,
+    "evals": 4530,
+    "sdf": 1308364,
+    "ms": 472.4287939999954
+   },
+   "final_ratio": 1.0000000000001201,
+   "folds": 6,
+   "turn": 178.34728978717695,
+   "total_iters": 38
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 32,
+    "evals": 163,
+    "sdf": 25230,
+    "ms": 27.274112000000628
+   },
+   "final_ratio": 1.0000000013986872,
+   "folds": 0,
+   "turn": 3.964031147543059,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 24,
+    "evals": 126,
+    "sdf": 30740,
+    "ms": 27.43141700000251
+   },
+   "final_ratio": 1.0000000000000029,
+   "folds": 0,
+   "turn": 1.5160274936234732,
+   "total_iters": 33
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 24,
+    "evals": 126,
+    "sdf": 30740,
+    "ms": 27.43141700000251
+   },
+   "final_ratio": 1.0000000000000029,
+   "folds": 0,
+   "turn": 1.5160274936234732,
+   "total_iters": 33
+  }
+ },
+ "6": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 38,
+    "evals": 7770,
+    "sdf": 2239380,
+    "ms": 1005.859387000001
+   },
+   "final_ratio": 0.9999999999998224,
+   "folds": 0,
+   "turn": 65.40361475278644,
+   "total_iters": 47
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 105,
+    "evals": 7587,
+    "sdf": 2176102,
+    "ms": 835.5211249999996
+   },
+   "final_ratio": 1.0000000000104572,
+   "folds": 0,
+   "turn": 52.57255355095842,
+   "total_iters": 111
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 90,
+    "evals": 434,
+    "sdf": 68092,
+    "ms": 64.03328099999328
+   },
+   "final_ratio": 1.0000000008778036,
+   "folds": 0,
+   "turn": 6.79037916433149,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 102,
+    "evals": 709,
+    "sdf": 181714,
+    "ms": 91.18834799998865
+   },
+   "final_ratio": 0.9999999999998348,
+   "folds": 0,
+   "turn": 6.397534853624911,
+   "total_iters": 111
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 91,
+    "evals": 416,
+    "sdf": 99296,
+    "ms": 59.539272999998616
+   },
+   "final_ratio": 0.32602718111923773,
+   "folds": 26,
+   "turn": 122.50784805593614,
+   "total_iters": 333
+  }
+ },
+ "7": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 22,
+    "evals": 6438,
+    "sdf": 1855652,
+    "ms": 822.7241710000044
+   },
+   "final_ratio": 1.0000000000001958,
+   "folds": 0,
+   "turn": 31.533205069322257,
+   "total_iters": 30
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 30,
+    "evals": 7380,
+    "sdf": 2133008,
+    "ms": 1263.805376999997
+   },
+   "final_ratio": 1.0000000000074687,
+   "folds": 0,
+   "turn": 31.533205069322257,
+   "total_iters": 34
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 59,
+    "evals": 295,
+    "sdf": 46110,
+    "ms": 75.66957199999536
+   },
+   "final_ratio": 1.0000000477404238,
+   "folds": 0,
+   "turn": 2.303604711626574,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 12,
+    "evals": 86,
+    "sdf": 21924,
+    "ms": 10.52244100000621
+   },
+   "final_ratio": 0.9999999999999502,
+   "folds": 0,
+   "turn": 0.5108704501851538,
+   "total_iters": 21
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 12,
+    "evals": 86,
+    "sdf": 21924,
+    "ms": 10.52244100000621
+   },
+   "final_ratio": 0.9999999999999502,
+   "folds": 0,
+   "turn": 0.5108704501851538,
+   "total_iters": 21
+  }
+ },
+ "8": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 40,
+    "evals": 7280,
+    "sdf": 2097744,
+    "ms": 737.2207129999993
+   },
+   "final_ratio": 0.9999999999999857,
+   "folds": 0,
+   "turn": 63.56762589882782,
+   "total_iters": 49
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 86,
+    "evals": 8783,
+    "sdf": 2526886,
+    "ms": 924.8974119999929
+   },
+   "final_ratio": 0.9999999999999906,
+   "folds": 0,
+   "turn": 31.794976683611797,
+   "total_iters": 90
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 82,
+    "evals": 352,
+    "sdf": 59160,
+    "ms": 54.569683999986296
+   },
+   "final_ratio": 1.0000000064292316,
+   "folds": 0,
+   "turn": 5.577601579124895,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 36,
+    "evals": 223,
+    "sdf": 56086,
+    "ms": 30.887129999996432
+   },
+   "final_ratio": 0.9999999999999931,
+   "folds": 0,
+   "turn": 5.052105453271686,
+   "total_iters": 42
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 36,
+    "evals": 223,
+    "sdf": 56086,
+    "ms": 30.887129999996432
+   },
+   "final_ratio": 0.9999999999999931,
+   "folds": 0,
+   "turn": 5.052105453271686,
+   "total_iters": 42
+  }
+ },
+ "9": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 3,
+    "evals": 594,
+    "sdf": 171332,
+    "ms": 61.72040100000231
+   },
+   "final_ratio": 1.0000000000094935,
+   "folds": 0,
+   "turn": 0.041012005117973864,
+   "total_iters": 6
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 4,
+    "evals": 721,
+    "sdf": 207930,
+    "ms": 76.23626099999115
+   },
+   "final_ratio": 1.0000000607302033,
+   "folds": 0,
+   "turn": 0.12545385538480627,
+   "total_iters": 4
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 20,
+    "evals": 112,
+    "sdf": 17168,
+    "ms": 17.9565359999998
+   },
+   "final_ratio": 1.0000287763298172,
+   "folds": 0,
+   "turn": 0.3232030290780846,
+   "total_iters": 68
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 2,
+    "evals": 14,
+    "sdf": 3364,
+    "ms": 1.876214000006371
+   },
+   "final_ratio": 1.000000000032966,
+   "folds": 0,
+   "turn": 0.003188603918722128,
+   "total_iters": 2
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 2,
+    "evals": 14,
+    "sdf": 3364,
+    "ms": 1.876214000006371
+   },
+   "final_ratio": 1.000000000032966,
+   "folds": 0,
+   "turn": 0.003188603918722128,
+   "total_iters": 2
+  }
+ },
+ "10": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 30,
+    "evals": 7466,
+    "sdf": 2147740,
+    "ms": 776.2546419999978
+   },
+   "final_ratio": 1.000000000000005,
+   "folds": 5,
+   "turn": 96.07200922383501,
+   "total_iters": 35
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 73,
+    "evals": 9615,
+    "sdf": 2771182,
+    "ms": 1175.1806520000086
+   },
+   "final_ratio": 1.0000000000000144,
+   "folds": 5,
+   "turn": 179.4821154738054,
+   "total_iters": 78
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 59,
+    "evals": 276,
+    "sdf": 44080,
+    "ms": 43.761801000002265
+   },
+   "final_ratio": 1.000000005963452,
+   "folds": 0,
+   "turn": 4.780296159440756,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 22,
+    "evals": 98,
+    "sdf": 23084,
+    "ms": 13.383139000012534
+   },
+   "final_ratio": 1.0000000000000258,
+   "folds": 0,
+   "turn": 2.110073660898915,
+   "total_iters": 26
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 22,
+    "evals": 98,
+    "sdf": 23084,
+    "ms": 13.383139000012534
+   },
+   "final_ratio": 1.0000000000000258,
+   "folds": 0,
+   "turn": 2.110073660898915,
+   "total_iters": 26
+  }
+ },
+ "11": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 21,
+    "evals": 4234,
+    "sdf": 1220436,
+    "ms": 501.87895199999843
+   },
+   "final_ratio": 1.0000000000000113,
+   "folds": 0,
+   "turn": 47.35827554145841,
+   "total_iters": 26
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 44,
+    "evals": 5355,
+    "sdf": 1542510,
+    "ms": 682.3526549999883
+   },
+   "final_ratio": 1.0000000001520888,
+   "folds": 0,
+   "turn": 26.23054622344251,
+   "total_iters": 47
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 55,
+    "evals": 293,
+    "sdf": 43674,
+    "ms": 45.308219000006034
+   },
+   "final_ratio": 1.0000000087784162,
+   "folds": 0,
+   "turn": 3.8136475862731056,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 22,
+    "evals": 135,
+    "sdf": 33814,
+    "ms": 18.850719999988996
+   },
+   "final_ratio": 1.000784892482601,
+   "folds": 0,
+   "turn": 1.6756685942791394,
+   "total_iters": 25
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 22,
+    "evals": 135,
+    "sdf": 33814,
+    "ms": 18.850719999988996
+   },
+   "final_ratio": 1.000784892482601,
+   "folds": 0,
+   "turn": 1.6756685942791394,
+   "total_iters": 25
+  }
+ },
+ "12": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 15,
+    "evals": 4408,
+    "sdf": 1273912,
+    "ms": 493.1988520000061
+   },
+   "final_ratio": 1.0000000000011375,
+   "folds": 0,
+   "turn": 22.100549534293283,
+   "total_iters": 25
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 39,
+    "evals": 6320,
+    "sdf": 1823752,
+    "ms": 661.7078700000008
+   },
+   "final_ratio": 1.0000000000123603,
+   "folds": 0,
+   "turn": 22.100549534293283,
+   "total_iters": 45
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 37,
+    "evals": 189,
+    "sdf": 29290,
+    "ms": 37.04261999999403
+   },
+   "final_ratio": 1.0000001088530743,
+   "folds": 0,
+   "turn": 2.5767206356121917,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 14,
+    "evals": 84,
+    "sdf": 20880,
+    "ms": 10.875033999994344
+   },
+   "final_ratio": 1.0000000000000846,
+   "folds": 0,
+   "turn": 0.26424970173816287,
+   "total_iters": 24
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 14,
+    "evals": 84,
+    "sdf": 20880,
+    "ms": 10.875033999994344
+   },
+   "final_ratio": 1.0000000000000846,
+   "folds": 0,
+   "turn": 0.26424970173816287,
+   "total_iters": 24
+  }
+ },
+ "13": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 25,
+    "evals": 3210,
+    "sdf": 921852,
+    "ms": 405.07376100001125
+   },
+   "final_ratio": 0.999999999999917,
+   "folds": 1,
+   "turn": 95.35123417668686,
+   "total_iters": 35
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 72,
+    "evals": 4112,
+    "sdf": 1176240,
+    "ms": 547.6505599999939
+   },
+   "final_ratio": 0.9999999999999217,
+   "folds": 4,
+   "turn": 143.78367652187725,
+   "total_iters": 84
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 81,
+    "evals": 345,
+    "sdf": 57826,
+    "ms": 53.597381000003
+   },
+   "final_ratio": 1.0000000065232293,
+   "folds": 0,
+   "turn": 7.391440898839809,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 47,
+    "evals": 334,
+    "sdf": 85724,
+    "ms": 42.09692599999926
+   },
+   "final_ratio": 0.9999999999999225,
+   "folds": 0,
+   "turn": 5.647478979127698,
+   "total_iters": 57
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 10,
+    "evals": 40,
+    "sdf": 9048,
+    "ms": 5.221315000000004
+   },
+   "final_ratio": 0.47070849794631375,
+   "folds": 0,
+   "turn": 8.575613105950325,
+   "total_iters": 67
+  }
+ },
+ "14": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 14,
+    "evals": 2538,
+    "sdf": 731844,
+    "ms": 255.29800500000022
+   },
+   "final_ratio": 0.999999999999829,
+   "folds": 0,
+   "turn": 9.527938139841893,
+   "total_iters": 21
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 15,
+    "evals": 3235,
+    "sdf": 934438,
+    "ms": 386.7681540000092
+   },
+   "final_ratio": 0.9999999999999291,
+   "folds": 0,
+   "turn": 17.68966802619933,
+   "total_iters": 22
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 68,
+    "evals": 335,
+    "sdf": 53070,
+    "ms": 70.50338000000522
+   },
+   "final_ratio": 1.0000006938065817,
+   "folds": 0,
+   "turn": 3.3700317917859444,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 9,
+    "evals": 65,
+    "sdf": 16530,
+    "ms": 13.502235000004248
+   },
+   "final_ratio": 0.9999999999998945,
+   "folds": 0,
+   "turn": 0.8602934931831161,
+   "total_iters": 18
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 9,
+    "evals": 65,
+    "sdf": 16530,
+    "ms": 13.502235000004248
+   },
+   "final_ratio": 0.9999999999998945,
+   "folds": 0,
+   "turn": 0.8602934931831161,
+   "total_iters": 18
+  }
+ },
+ "15": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 18,
+    "evals": 3070,
+    "sdf": 885196,
+    "ms": 317.97599300000456
+   },
+   "final_ratio": 0.9999999999999806,
+   "folds": 0,
+   "turn": 49.42719553563584,
+   "total_iters": 23
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 18,
+    "evals": 2146,
+    "sdf": 617932,
+    "ms": 375.9283720000042
+   },
+   "final_ratio": 1.0000000000003317,
+   "folds": 0,
+   "turn": 23.595714131512274,
+   "total_iters": 22
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 38,
+    "evals": 168,
+    "sdf": 27840,
+    "ms": 29.67388799999071
+   },
+   "final_ratio": 1.0000000015470536,
+   "folds": 0,
+   "turn": 4.520352332242423,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 29,
+    "evals": 183,
+    "sdf": 46110,
+    "ms": 40.592336000003115
+   },
+   "final_ratio": 1.0000000000000082,
+   "folds": 0,
+   "turn": 3.571988527344163,
+   "total_iters": 34
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 23,
+    "evals": 144,
+    "sdf": 36192,
+    "ms": 32.066074999988814
+   },
+   "final_ratio": 1.0000000000000269,
+   "folds": 0,
+   "turn": 4.528521791148446,
+   "total_iters": 26
+  }
+ },
+ "16": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 25,
+    "evals": 5002,
+    "sdf": 1440140,
+    "ms": 561.1535099999969
+   },
+   "final_ratio": 0.9999999999999856,
+   "folds": 0,
+   "turn": 53.89916106413269,
+   "total_iters": 33
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 50,
+    "evals": 4469,
+    "sdf": 1284410,
+    "ms": 503.76733800000295
+   },
+   "final_ratio": 1.0000000000194114,
+   "folds": 0,
+   "turn": 63.66463538485857,
+   "total_iters": 54
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 75,
+    "evals": 323,
+    "sdf": 54230,
+    "ms": 55.51523500000144
+   },
+   "final_ratio": 1.0000000025145486,
+   "folds": 0,
+   "turn": 4.736526835306676,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 60,
+    "evals": 333,
+    "sdf": 82418,
+    "ms": 43.79346300000009
+   },
+   "final_ratio": 0.9999999999999852,
+   "folds": 0,
+   "turn": 4.363264082442631,
+   "total_iters": 66
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 35,
+    "evals": 255,
+    "sdf": 65598,
+    "ms": 34.0630280000056
+   },
+   "final_ratio": 0.9999999999999859,
+   "folds": 0,
+   "turn": 4.6313221484723694,
+   "total_iters": 41
+  }
+ },
+ "17": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 20,
+    "evals": 5052,
+    "sdf": 1455104,
+    "ms": 534.0219609999934
+   },
+   "final_ratio": 0.9999999999999785,
+   "folds": 0,
+   "turn": 63.75445153898855,
+   "total_iters": 27
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 64,
+    "evals": 8082,
+    "sdf": 2328700,
+    "ms": 942.3898140000091
+   },
+   "final_ratio": 1.0000000000008924,
+   "folds": 0,
+   "turn": 29.673216009286925,
+   "total_iters": 70
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 65,
+    "evals": 303,
+    "sdf": 48198,
+    "ms": 51.872201999998424
+   },
+   "final_ratio": 1.0000005538740158,
+   "folds": 0,
+   "turn": 4.299726736197174,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 22,
+    "evals": 116,
+    "sdf": 28304,
+    "ms": 16.019376000002694
+   },
+   "final_ratio": 1.0000000000001794,
+   "folds": 0,
+   "turn": 1.5527185373243795,
+   "total_iters": 25
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 22,
+    "evals": 116,
+    "sdf": 28304,
+    "ms": 16.019376000002694
+   },
+   "final_ratio": 1.0000000000001794,
+   "folds": 0,
+   "turn": 1.5527185373243795,
+   "total_iters": 25
+  }
+ },
+ "18": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 45,
+    "evals": 8938,
+    "sdf": 2575780,
+    "ms": 1339.815682000008
+   },
+   "final_ratio": 0.999999999999864,
+   "folds": 9,
+   "turn": 179.4662152559011,
+   "total_iters": 53
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 111,
+    "evals": 8012,
+    "sdf": 2297960,
+    "ms": 921.299918999992
+   },
+   "final_ratio": 1.0000000000555258,
+   "folds": 8,
+   "turn": 178.90629487128203,
+   "total_iters": 118
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 130,
+    "evals": 600,
+    "sdf": 96048,
+    "ms": 132.85324799998932
+   },
+   "final_ratio": 1.0000000048018043,
+   "folds": 4,
+   "turn": 15.042839839952082,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 3,
+    "evals": 14,
+    "sdf": 3132,
+    "ms": 2.322297999995726
+   },
+   "final_ratio": 0.17644800295681456,
+   "folds": 0,
+   "turn": 2.3187982011554444,
+   "total_iters": 38
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 3,
+    "evals": 14,
+    "sdf": 3132,
+    "ms": 2.322297999995726
+   },
+   "final_ratio": 0.17644800295681456,
+   "folds": 0,
+   "turn": 2.3187982011554444,
+   "total_iters": 38
+  }
+ },
+ "19": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 13,
+    "evals": 1816,
+    "sdf": 523392,
+    "ms": 202.43298299999424
+   },
+   "final_ratio": 0.9999999999999944,
+   "folds": 0,
+   "turn": 42.18473845388008,
+   "total_iters": 17
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 10,
+    "evals": 1255,
+    "sdf": 361398,
+    "ms": 174.84661700000004
+   },
+   "final_ratio": 1.0000000065062475,
+   "folds": 0,
+   "turn": 41.116747053763994,
+   "total_iters": 12
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 14,
+    "evals": 99,
+    "sdf": 12934,
+    "ms": 14.69993700000316
+   },
+   "final_ratio": 1.00000000437266,
+   "folds": 0,
+   "turn": 2.420650408476493,
+   "total_iters": 126
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 6,
+    "evals": 30,
+    "sdf": 7076,
+    "ms": 5.876597000010975
+   },
+   "final_ratio": 1.0000000000000275,
+   "folds": 0,
+   "turn": 0.5176438234764973,
+   "total_iters": 8
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 6,
+    "evals": 30,
+    "sdf": 7076,
+    "ms": 5.876597000010975
+   },
+   "final_ratio": 1.0000000000000275,
+   "folds": 0,
+   "turn": 0.5176438234764973,
+   "total_iters": 8
+  }
+ },
+ "20": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 40,
+    "evals": 9544,
+    "sdf": 2752912,
+    "ms": 1216.2119269999891
+   },
+   "final_ratio": 0.9999999999999328,
+   "folds": 0,
+   "turn": 57.8576390476506,
+   "total_iters": 45
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 92,
+    "evals": 6858,
+    "sdf": 1968172,
+    "ms": 741.3010540000187
+   },
+   "final_ratio": 1.000000000000006,
+   "folds": 0,
+   "turn": 25.865641510592518,
+   "total_iters": 97
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 80,
+    "evals": 370,
+    "sdf": 59740,
+    "ms": 57.56078800001774
+   },
+   "final_ratio": 1.0000000037759305,
+   "folds": 0,
+   "turn": 6.527909267415851,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 48,
+    "evals": 346,
+    "sdf": 88972,
+    "ms": 43.45565299999521
+   },
+   "final_ratio": 0.9999999999999358,
+   "folds": 0,
+   "turn": 5.228827019310979,
+   "total_iters": 59
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 15,
+    "evals": 61,
+    "sdf": 13978,
+    "ms": 14.466498000018646
+   },
+   "final_ratio": 0.5305591438782009,
+   "folds": 26,
+   "turn": 22.027319416819758,
+   "total_iters": 102
+  }
+ },
+ "21": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 48,
+    "evals": 11824,
+    "sdf": 3404368,
+    "ms": 1608.4355870000024
+   },
+   "final_ratio": 0.9999999999999886,
+   "folds": 6,
+   "turn": 121.70212232441602,
+   "total_iters": 52
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 89,
+    "evals": 10954,
+    "sdf": 3156012,
+    "ms": 1863.4150519999935
+   },
+   "final_ratio": 0.9999999999999916,
+   "folds": 3,
+   "turn": 175.38807359843736,
+   "total_iters": 94
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 126,
+    "evals": 575,
+    "sdf": 92742,
+    "ms": 135.57579999999803
+   },
+   "final_ratio": 1.0000000005775749,
+   "folds": 0,
+   "turn": 4.570792040336698,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 48,
+    "evals": 311,
+    "sdf": 78822,
+    "ms": 44.22451600001409
+   },
+   "final_ratio": 1.000000000000075,
+   "folds": 0,
+   "turn": 4.011792836040791,
+   "total_iters": 55
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 48,
+    "evals": 311,
+    "sdf": 78822,
+    "ms": 44.22451600001409
+   },
+   "final_ratio": 1.000000000000075,
+   "folds": 0,
+   "turn": 4.011792836040791,
+   "total_iters": 55
+  }
+ },
+ "22": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 30,
+    "evals": 9626,
+    "sdf": 2780636,
+    "ms": 1322.9056360000016
+   },
+   "final_ratio": 0.9999999999996131,
+   "folds": 0,
+   "turn": 51.9742853567425,
+   "total_iters": 33
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 80,
+    "evals": 9489,
+    "sdf": 2733250,
+    "ms": 1289.2981820000102
+   },
+   "final_ratio": 0.9999999999996192,
+   "folds": 0,
+   "turn": 26.365281737049568,
+   "total_iters": 85
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 68,
+    "evals": 322,
+    "sdf": 50460,
+    "ms": 49.051687000002175
+   },
+   "final_ratio": 1.000000001068612,
+   "folds": 0,
+   "turn": 4.4430767897894725,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 35,
+    "evals": 170,
+    "sdf": 40948,
+    "ms": 21.84211699997718
+   },
+   "final_ratio": 0.9999999999996139,
+   "folds": 0,
+   "turn": 1.4027788460129345,
+   "total_iters": 38
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 22,
+    "evals": 150,
+    "sdf": 38164,
+    "ms": 18.92393199997855
+   },
+   "final_ratio": 0.9999999999996408,
+   "folds": 0,
+   "turn": 9.115282761616928,
+   "total_iters": 28
+  }
+ },
+ "23": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 41,
+    "evals": 10866,
+    "sdf": 3135596,
+    "ms": 1315.5333029999952
+   },
+   "final_ratio": 0.9999999999999377,
+   "folds": 13,
+   "turn": 179.3520477681328,
+   "total_iters": 51
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 186,
+    "evals": 16297,
+    "sdf": 4682978,
+    "ms": 1914.6802289999982
+   },
+   "final_ratio": 0.9999999999998679,
+   "folds": 16,
+   "turn": 179.63613277385736,
+   "total_iters": 206
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 76,
+    "evals": 419,
+    "sdf": 62118,
+    "ms": 67.03015200000095
+   },
+   "final_ratio": 1.000000000719787,
+   "folds": 9,
+   "turn": 25.336439623356107,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 23,
+    "evals": 140,
+    "sdf": 35032,
+    "ms": 18.753129999993234
+   },
+   "final_ratio": 1.0000000000035605,
+   "folds": 0,
+   "turn": 1.9661490552291647,
+   "total_iters": 33
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 23,
+    "evals": 140,
+    "sdf": 35032,
+    "ms": 18.753129999993234
+   },
+   "final_ratio": 1.0000000000035605,
+   "folds": 0,
+   "turn": 1.9661490552291647,
+   "total_iters": 33
+  }
+ },
+ "24": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 15,
+    "evals": 3300,
+    "sdf": 952824,
+    "ms": 362.2188570000162
+   },
+   "final_ratio": 0.9999999999995419,
+   "folds": 0,
+   "turn": 7.865447571169235,
+   "total_iters": 20
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 24,
+    "evals": 3709,
+    "sdf": 1069810,
+    "ms": 383.652383999987
+   },
+   "final_ratio": 0.9999999999995017,
+   "folds": 0,
+   "turn": 7.865447571169235,
+   "total_iters": 26
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 82,
+    "evals": 384,
+    "sdf": 61248,
+    "ms": 57.231694999984484
+   },
+   "final_ratio": 1.0000008522488464,
+   "folds": 0,
+   "turn": 2.877131709329677,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 17,
+    "evals": 129,
+    "sdf": 33234,
+    "ms": 15.727210000022751
+   },
+   "final_ratio": 0.9999999999995303,
+   "folds": 0,
+   "turn": 0.5210172614905726,
+   "total_iters": 19
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 17,
+    "evals": 129,
+    "sdf": 33234,
+    "ms": 15.727210000022751
+   },
+   "final_ratio": 0.9999999999995303,
+   "folds": 0,
+   "turn": 0.5210172614905726,
+   "total_iters": 19
+  }
+ },
+ "25": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 39,
+    "evals": 8156,
+    "sdf": 2351784,
+    "ms": 827.1169600000121
+   },
+   "final_ratio": 1.0000000000000024,
+   "folds": 6,
+   "turn": 121.26114929596845,
+   "total_iters": 44
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 103,
+    "evals": 10835,
+    "sdf": 3118022,
+    "ms": 1584.2053730000032
+   },
+   "final_ratio": 1.0000000000019849,
+   "folds": 3,
+   "turn": 129.36416229262406,
+   "total_iters": 106
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 138,
+    "evals": 643,
+    "sdf": 102950,
+    "ms": 157.84926500001006
+   },
+   "final_ratio": 1.0000000010491739,
+   "folds": 0,
+   "turn": 4.6663984482261816,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 36,
+    "evals": 245,
+    "sdf": 62466,
+    "ms": 51.837600999988354
+   },
+   "final_ratio": 1.0000000000000215,
+   "folds": 0,
+   "turn": 2.142549539510192,
+   "total_iters": 40
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 36,
+    "evals": 245,
+    "sdf": 62466,
+    "ms": 51.837600999988354
+   },
+   "final_ratio": 1.0000000000000215,
+   "folds": 0,
+   "turn": 2.142549539510192,
+   "total_iters": 40
+  }
+ },
+ "26": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 36,
+    "evals": 8082,
+    "sdf": 2331948,
+    "ms": 1026.2665660000039
+   },
+   "final_ratio": 1.0000000000000009,
+   "folds": 0,
+   "turn": 56.45294201338516,
+   "total_iters": 42
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 73,
+    "evals": 8312,
+    "sdf": 2393776,
+    "ms": 862.9727719999778
+   },
+   "final_ratio": 1.0000000000000029,
+   "folds": 0,
+   "turn": 60.09800525968958,
+   "total_iters": 77
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 105,
+    "evals": 478,
+    "sdf": 76908,
+    "ms": 73.04812199998878
+   },
+   "final_ratio": 1.0000000002835965,
+   "folds": 0,
+   "turn": 4.705806200544209,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 38,
+    "evals": 259,
+    "sdf": 66062,
+    "ms": 36.17078900001047
+   },
+   "final_ratio": 1.0000000000001146,
+   "folds": 0,
+   "turn": 3.9203646980772167,
+   "total_iters": 45
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 38,
+    "evals": 259,
+    "sdf": 66062,
+    "ms": 36.17078900001047
+   },
+   "final_ratio": 1.0000000000001146,
+   "folds": 0,
+   "turn": 3.9203646980772167,
+   "total_iters": 45
+  }
+ },
+ "27": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 8,
+    "evals": 1446,
+    "sdf": 417252,
+    "ms": 149.2481110000199
+   },
+   "final_ratio": 0.9999999999996685,
+   "folds": 0,
+   "turn": 3.7081835260638742,
+   "total_iters": 12
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 6,
+    "evals": 753,
+    "sdf": 216746,
+    "ms": 79.30768299999613
+   },
+   "final_ratio": 1.000010912771556,
+   "folds": 0,
+   "turn": 4.187915297602254,
+   "total_iters": 7
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 40,
+    "evals": 211,
+    "sdf": 31726,
+    "ms": 30.59946099998001
+   },
+   "final_ratio": 1.000005904341233,
+   "folds": 0,
+   "turn": 3.1860045898088716,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 4,
+    "evals": 22,
+    "sdf": 5220,
+    "ms": 2.999165999995057
+   },
+   "final_ratio": 1.000000029768987,
+   "folds": 0,
+   "turn": 0.07540774580306658,
+   "total_iters": 5
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 4,
+    "evals": 22,
+    "sdf": 5220,
+    "ms": 2.999165999995057
+   },
+   "final_ratio": 1.000000029768987,
+   "folds": 0,
+   "turn": 0.07540774580306658,
+   "total_iters": 5
+  }
+ },
+ "28": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 22,
+    "evals": 3824,
+    "sdf": 1101304,
+    "ms": 380.6082850000223
+   },
+   "final_ratio": 1.000000000000002,
+   "folds": 0,
+   "turn": 45.386615475211485,
+   "total_iters": 26
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 30,
+    "evals": 3638,
+    "sdf": 1048060,
+    "ms": 375.4440929999987
+   },
+   "final_ratio": 1.0000000000776004,
+   "folds": 0,
+   "turn": 22.07036910309423,
+   "total_iters": 33
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 48,
+    "evals": 227,
+    "sdf": 36598,
+    "ms": 34.62933899999143
+   },
+   "final_ratio": 1.0000000324072178,
+   "folds": 0,
+   "turn": 3.1282582993269847,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 15,
+    "evals": 107,
+    "sdf": 27318,
+    "ms": 13.735827999994399
+   },
+   "final_ratio": 1.0000000000000027,
+   "folds": 0,
+   "turn": 2.0984590067198274,
+   "total_iters": 25
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 15,
+    "evals": 107,
+    "sdf": 27318,
+    "ms": 13.735827999994399
+   },
+   "final_ratio": 1.0000000000000027,
+   "folds": 0,
+   "turn": 2.0984590067198274,
+   "total_iters": 25
+  }
+ },
+ "29": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 28,
+    "evals": 6762,
+    "sdf": 1946132,
+    "ms": 835.5916829999899
+   },
+   "final_ratio": 0.999999999999988,
+   "folds": 6,
+   "turn": 179.7758858645328,
+   "total_iters": 36
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 80,
+    "evals": 8319,
+    "sdf": 2394182,
+    "ms": 1184.2192520000197
+   },
+   "final_ratio": 0.9999999999999918,
+   "folds": 6,
+   "turn": 179.82834003305283,
+   "total_iters": 83
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 67,
+    "evals": 310,
+    "sdf": 49532,
+    "ms": 50.612929000010354
+   },
+   "final_ratio": 1.0000000025575497,
+   "folds": 0,
+   "turn": 8.432539977223833,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 22,
+    "evals": 105,
+    "sdf": 25114,
+    "ms": 22.71389800000634
+   },
+   "final_ratio": 0.9999999999999876,
+   "folds": 0,
+   "turn": 2.4959373962051448,
+   "total_iters": 35
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 22,
+    "evals": 105,
+    "sdf": 25114,
+    "ms": 22.71389800000634
+   },
+   "final_ratio": 0.9999999999999876,
+   "folds": 0,
+   "turn": 2.4959373962051448,
+   "total_iters": 35
+  }
+ },
+ "30": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 26,
+    "evals": 5150,
+    "sdf": 1481900,
+    "ms": 535.3021730000194
+   },
+   "final_ratio": 0.999999999999886,
+   "folds": 0,
+   "turn": 48.14621053791855,
+   "total_iters": 36
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 44,
+    "evals": 5685,
+    "sdf": 1638442,
+    "ms": 656.2265599999932
+   },
+   "final_ratio": 1.0000000000000362,
+   "folds": 0,
+   "turn": 21.73666729361642,
+   "total_iters": 46
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 63,
+    "evals": 305,
+    "sdf": 48314,
+    "ms": 48.60585000000128
+   },
+   "final_ratio": 1.0000000032066885,
+   "folds": 0,
+   "turn": 2.846643726575864,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 12,
+    "evals": 81,
+    "sdf": 20474,
+    "ms": 10.701020999988486
+   },
+   "final_ratio": 0.978717792294835,
+   "folds": 0,
+   "turn": 1.6033343765654673,
+   "total_iters": 33
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 12,
+    "evals": 81,
+    "sdf": 20474,
+    "ms": 10.701020999988486
+   },
+   "final_ratio": 0.978717792294835,
+   "folds": 0,
+   "turn": 1.6033343765654673,
+   "total_iters": 33
+  }
+ },
+ "31": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 53,
+    "evals": 15296,
+    "sdf": 4413800,
+    "ms": 1836.3092090000066
+   },
+   "final_ratio": 0.9999999999997956,
+   "folds": 3,
+   "turn": 83.17866132620111,
+   "total_iters": 61
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 108,
+    "evals": 16144,
+    "sdf": 4656704,
+    "ms": 2211.2297799999965
+   },
+   "final_ratio": 1.0000000000000442,
+   "folds": 6,
+   "turn": 179.53649209587928,
+   "total_iters": 113
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 86,
+    "evals": 415,
+    "sdf": 65598,
+    "ms": 101.71452200000886
+   },
+   "final_ratio": 1.0000000007038905,
+   "folds": 0,
+   "turn": 4.532600395502469,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 67,
+    "evals": 411,
+    "sdf": 103414,
+    "ms": 55.4866750000258
+   },
+   "final_ratio": 0.9999999999999679,
+   "folds": 0,
+   "turn": 2.43293817707433,
+   "total_iters": 72
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 67,
+    "evals": 411,
+    "sdf": 103414,
+    "ms": 55.4866750000258
+   },
+   "final_ratio": 0.9999999999999679,
+   "folds": 0,
+   "turn": 2.43293817707433,
+   "total_iters": 72
+  }
+ },
+ "32": {
+  "Newton-CG (scipy)": {
+   "work": null,
+   "final_ratio": 1.0040462780831985,
+   "folds": 0,
+   "turn": 47.93081109138914,
+   "total_iters": 28
+  },
+  "trust-ncg (scipy)": {
+   "work": null,
+   "final_ratio": 1.004046278083267,
+   "folds": 0,
+   "turn": 30.229636338277437,
+   "total_iters": 38
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 118,
+    "evals": 550,
+    "sdf": 87348,
+    "ms": 120.8189280000056
+   },
+   "final_ratio": 1.0000000053157463,
+   "folds": 0,
+   "turn": 4.021227243482326,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": null,
+   "final_ratio": 1.0040462780832033,
+   "folds": 0,
+   "turn": 3.1888745780631442,
+   "total_iters": 21
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": null,
+   "final_ratio": 1.0040462780832033,
+   "folds": 0,
+   "turn": 3.1888745780631442,
+   "total_iters": 21
+  }
+ },
+ "33": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 23,
+    "evals": 5002,
+    "sdf": 1441068,
+    "ms": 531.9430120000277
+   },
+   "final_ratio": 1.0000000000000295,
+   "folds": 1,
+   "turn": 67.34018852890756,
+   "total_iters": 30
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 60,
+    "evals": 6216,
+    "sdf": 1788952,
+    "ms": 689.4355910000058
+   },
+   "final_ratio": 1.000000001007245,
+   "folds": 4,
+   "turn": 68.28269382959166,
+   "total_iters": 68
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 39,
+    "evals": 213,
+    "sdf": 31146,
+    "ms": 30.310719999988578
+   },
+   "final_ratio": 1.0000000038377144,
+   "folds": 0,
+   "turn": 4.827857860814992,
+   "total_iters": 263
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 23,
+    "evals": 110,
+    "sdf": 26332,
+    "ms": 26.59217900000499
+   },
+   "final_ratio": 1.0000000000000053,
+   "folds": 0,
+   "turn": 1.4594960449035206,
+   "total_iters": 37
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 25,
+    "evals": 104,
+    "sdf": 24128,
+    "ms": 25.84653700000672
+   },
+   "final_ratio": 1.000000000000087,
+   "folds": 0,
+   "turn": 8.65603917671477,
+   "total_iters": 33
+  }
+ },
+ "34": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 40,
+    "evals": 9276,
+    "sdf": 2673800,
+    "ms": 934.2979459999867
+   },
+   "final_ratio": 0.9999999999999654,
+   "folds": 0,
+   "turn": 66.90466007306479,
+   "total_iters": 47
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 78,
+    "evals": 10067,
+    "sdf": 2901102,
+    "ms": 1045.5969839999852
+   },
+   "final_ratio": 0.9999999999999407,
+   "folds": 0,
+   "turn": 51.64944899906596,
+   "total_iters": 84
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 125,
+    "evals": 600,
+    "sdf": 94656,
+    "ms": 90.67027300000063
+   },
+   "final_ratio": 1.0000000005824488,
+   "folds": 0,
+   "turn": 5.038934204848244,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 45,
+    "evals": 285,
+    "sdf": 71978,
+    "ms": 65.34559400000717
+   },
+   "final_ratio": 1.0000000000000886,
+   "folds": 0,
+   "turn": 3.5959332738065948,
+   "total_iters": 53
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 45,
+    "evals": 285,
+    "sdf": 71978,
+    "ms": 65.34559400000717
+   },
+   "final_ratio": 1.0000000000000886,
+   "folds": 0,
+   "turn": 3.5959332738065948,
+   "total_iters": 53
+  }
+ },
+ "35": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 10,
+    "evals": 1710,
+    "sdf": 492884,
+    "ms": 243.000330000001
+   },
+   "final_ratio": 1.0000000000010298,
+   "folds": 0,
+   "turn": 2.3034325166176255,
+   "total_iters": 12
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 6,
+    "evals": 863,
+    "sdf": 248646,
+    "ms": 126.48868600001606
+   },
+   "final_ratio": 1.0000000008282122,
+   "folds": 0,
+   "turn": 2.51364443378208,
+   "total_iters": 7
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 20,
+    "evals": 128,
+    "sdf": 18560,
+    "ms": 22.580456000014237
+   },
+   "final_ratio": 1.0000003483402873,
+   "folds": 0,
+   "turn": 3.274230673065075,
+   "total_iters": 87
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 4,
+    "evals": 22,
+    "sdf": 5220,
+    "ms": 4.148539999988543
+   },
+   "final_ratio": 1.000000000084144,
+   "folds": 0,
+   "turn": 0.03459237714321572,
+   "total_iters": 5
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 4,
+    "evals": 22,
+    "sdf": 5220,
+    "ms": 4.148539999988543
+   },
+   "final_ratio": 1.000000000084144,
+   "folds": 0,
+   "turn": 0.03459237714321572,
+   "total_iters": 5
+  }
+ },
+ "36": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 15,
+    "evals": 2734,
+    "sdf": 788684,
+    "ms": 390.72075400000017
+   },
+   "final_ratio": 0.999999999999971,
+   "folds": 0,
+   "turn": 38.1030696284582,
+   "total_iters": 21
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 19,
+    "evals": 1980,
+    "sdf": 569560,
+    "ms": 324.44083600000795
+   },
+   "final_ratio": 0.9999999999999712,
+   "folds": 0,
+   "turn": 20.466029374502202,
+   "total_iters": 23
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 48,
+    "evals": 243,
+    "sdf": 36830,
+    "ms": 39.83833600000253
+   },
+   "final_ratio": 1.000000000626777,
+   "folds": 0,
+   "turn": 3.4377174308445673,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 18,
+    "evals": 133,
+    "sdf": 34162,
+    "ms": 17.468748999988293
+   },
+   "final_ratio": 1.000000000004118,
+   "folds": 0,
+   "turn": 2.9044765938898975,
+   "total_iters": 22
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 18,
+    "evals": 133,
+    "sdf": 34162,
+    "ms": 17.468748999988293
+   },
+   "final_ratio": 1.000000000004118,
+   "folds": 0,
+   "turn": 2.9044765938898975,
+   "total_iters": 22
+  }
+ },
+ "37": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 14,
+    "evals": 1846,
+    "sdf": 531164,
+    "ms": 212.80145200000788
+   },
+   "final_ratio": 1.0,
+   "folds": 0,
+   "turn": 18.72866954656699,
+   "total_iters": 18
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 15,
+    "evals": 2284,
+    "sdf": 658648,
+    "ms": 249.05539499999918
+   },
+   "final_ratio": 0.9999999999999859,
+   "folds": 0,
+   "turn": 18.72866954656699,
+   "total_iters": 19
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 36,
+    "evals": 177,
+    "sdf": 27202,
+    "ms": 41.85875699999997
+   },
+   "final_ratio": 1.0000000046137278,
+   "folds": 0,
+   "turn": 3.1352321161457968,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 14,
+    "evals": 98,
+    "sdf": 24940,
+    "ms": 12.470942999982526
+   },
+   "final_ratio": 0.9999999999999826,
+   "folds": 0,
+   "turn": 1.1728552708933706,
+   "total_iters": 18
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 14,
+    "evals": 98,
+    "sdf": 24940,
+    "ms": 12.470942999982526
+   },
+   "final_ratio": 0.9999999999999826,
+   "folds": 0,
+   "turn": 1.1728552708933706,
+   "total_iters": 18
+  }
+ },
+ "38": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 20,
+    "evals": 4530,
+    "sdf": 1307204,
+    "ms": 520.3733499999998
+   },
+   "final_ratio": 0.9999999999998401,
+   "folds": 0,
+   "turn": 42.76905966183822,
+   "total_iters": 27
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 47,
+    "evals": 8030,
+    "sdf": 2317796,
+    "ms": 934.9569719999806
+   },
+   "final_ratio": 1.0000000000020097,
+   "folds": 0,
+   "turn": 20.90777815557906,
+   "total_iters": 61
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 101,
+    "evals": 499,
+    "sdf": 77894,
+    "ms": 93.49432500002308
+   },
+   "final_ratio": 1.0000000013031773,
+   "folds": 0,
+   "turn": 3.112909376522672,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 19,
+    "evals": 144,
+    "sdf": 37120,
+    "ms": 23.5275139999942
+   },
+   "final_ratio": 0.9999999999998385,
+   "folds": 0,
+   "turn": 1.6736207243510421,
+   "total_iters": 30
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 15,
+    "evals": 125,
+    "sdf": 32538,
+    "ms": 21.106836000001294
+   },
+   "final_ratio": 1.0000000000016207,
+   "folds": 0,
+   "turn": 1.674719706689122,
+   "total_iters": 27
+  }
+ },
+ "39": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 22,
+    "evals": 6062,
+    "sdf": 1749164,
+    "ms": 854.0089050000006
+   },
+   "final_ratio": 0.9999999999999996,
+   "folds": 0,
+   "turn": 43.284443010038856,
+   "total_iters": 29
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 61,
+    "evals": 7885,
+    "sdf": 2272498,
+    "ms": 916.6073519999998
+   },
+   "final_ratio": 1.0000000000000124,
+   "folds": 0,
+   "turn": 21.755993365243924,
+   "total_iters": 65
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 102,
+    "evals": 465,
+    "sdf": 75690,
+    "ms": 70.67934699998091
+   },
+   "final_ratio": 1.0000000194095817,
+   "folds": 0,
+   "turn": 2.8784222886027075,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 19,
+    "evals": 121,
+    "sdf": 30450,
+    "ms": 14.960523000013382
+   },
+   "final_ratio": 1.000000000000004,
+   "folds": 0,
+   "turn": 1.7556260651350364,
+   "total_iters": 28
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 19,
+    "evals": 121,
+    "sdf": 30450,
+    "ms": 14.960523000013382
+   },
+   "final_ratio": 1.000000000000004,
+   "folds": 0,
+   "turn": 1.7556260651350364,
+   "total_iters": 28
+  }
+ },
+ "40": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 45,
+    "evals": 10384,
+    "sdf": 2993032,
+    "ms": 1148.571180999994
+   },
+   "final_ratio": 0.9999999999999756,
+   "folds": 6,
+   "turn": 133.5126552412896,
+   "total_iters": 52
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 95,
+    "evals": 10035,
+    "sdf": 2887878,
+    "ms": 1300.107975000003
+   },
+   "final_ratio": 1.0000000001588938,
+   "folds": 5,
+   "turn": 168.91023830019705,
+   "total_iters": 99
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 88,
+    "evals": 396,
+    "sdf": 64032,
+    "ms": 98.25354800000241
+   },
+   "final_ratio": 1.0000000079075793,
+   "folds": 0,
+   "turn": 6.5834637617225,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 43,
+    "evals": 285,
+    "sdf": 72442,
+    "ms": 38.25161000000321
+   },
+   "final_ratio": 0.9999999999999871,
+   "folds": 0,
+   "turn": 4.353509083750636,
+   "total_iters": 48
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 43,
+    "evals": 285,
+    "sdf": 72442,
+    "ms": 38.25161000000321
+   },
+   "final_ratio": 0.9999999999999871,
+   "folds": 0,
+   "turn": 4.353509083750636,
+   "total_iters": 48
+  }
+ },
+ "41": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 25,
+    "evals": 5714,
+    "sdf": 1648244,
+    "ms": 832.4428969999929
+   },
+   "final_ratio": 0.9999999999999996,
+   "folds": 0,
+   "turn": 59.729628944875856,
+   "total_iters": 31
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 59,
+    "evals": 6513,
+    "sdf": 1875082,
+    "ms": 970.95243199999
+   },
+   "final_ratio": 1.0000000000000713,
+   "folds": 0,
+   "turn": 45.420274177552905,
+   "total_iters": 62
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 54,
+    "evals": 266,
+    "sdf": 41180,
+    "ms": 42.56015999999363
+   },
+   "final_ratio": 1.000000000062668,
+   "folds": 0,
+   "turn": 4.37856873475888,
+   "total_iters": 290
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 27,
+    "evals": 130,
+    "sdf": 31204,
+    "ms": 17.9505130000166
+   },
+   "final_ratio": 1.0000000000009297,
+   "folds": 0,
+   "turn": 1.5530711168918807,
+   "total_iters": 39
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 27,
+    "evals": 130,
+    "sdf": 31204,
+    "ms": 17.9505130000166
+   },
+   "final_ratio": 1.0000000000009297,
+   "folds": 0,
+   "turn": 1.5530711168918807,
+   "total_iters": 39
+  }
+ },
+ "42": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 18,
+    "evals": 2444,
+    "sdf": 704120,
+    "ms": 273.26701600000547
+   },
+   "final_ratio": 0.9999999999999759,
+   "folds": 0,
+   "turn": 66.82867992712602,
+   "total_iters": 31
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 46,
+    "evals": 2285,
+    "sdf": 651746,
+    "ms": 399.6401349999985
+   },
+   "final_ratio": 1.0000683517093023,
+   "folds": 0,
+   "turn": 64.10165316011589,
+   "total_iters": 50
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 43,
+    "evals": 193,
+    "sdf": 32306,
+    "ms": 36.76889700000174
+   },
+   "final_ratio": 1.0000683548533553,
+   "folds": 0,
+   "turn": 5.199637189659385,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 31,
+    "evals": 207,
+    "sdf": 52606,
+    "ms": 43.434946999980184
+   },
+   "final_ratio": 0.9999999999999759,
+   "folds": 0,
+   "turn": 4.155056470346416,
+   "total_iters": 37
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 20,
+    "evals": 123,
+    "sdf": 30798,
+    "ms": 24.621060000015405
+   },
+   "final_ratio": 1.0000683517085454,
+   "folds": 0,
+   "turn": 4.878508574237669,
+   "total_iters": 26
+  }
+ },
+ "43": {
+  "Newton-CG (scipy)": {
+   "work": null,
+   "final_ratio": 1.0172896808746155,
+   "folds": 0,
+   "turn": 34.061808287739446,
+   "total_iters": 22
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 53,
+    "evals": 7982,
+    "sdf": 2302252,
+    "ms": 846.4235250000058
+   },
+   "final_ratio": 1.0000000000828528,
+   "folds": 0,
+   "turn": 15.5192405532393,
+   "total_iters": 56
+  },
+  "proposed L-BFGS m=4": {
+   "work": null,
+   "final_ratio": 1.0172896813413972,
+   "folds": 0,
+   "turn": 3.5700252682131772,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 24,
+    "evals": 166,
+    "sdf": 42340,
+    "ms": 23.770558999984814
+   },
+   "final_ratio": 0.9999999999826308,
+   "folds": 0,
+   "turn": 2.658704356382457,
+   "total_iters": 28
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 24,
+    "evals": 166,
+    "sdf": 42340,
+    "ms": 23.770558999984814
+   },
+   "final_ratio": 0.9999999999826308,
+   "folds": 0,
+   "turn": 2.658704356382457,
+   "total_iters": 28
+  }
+ },
+ "44": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 27,
+    "evals": 8430,
+    "sdf": 2433796,
+    "ms": 917.3484050000127
+   },
+   "final_ratio": 1.000000000000088,
+   "folds": 0,
+   "turn": 63.47328088405779,
+   "total_iters": 37
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 68,
+    "evals": 9638,
+    "sdf": 2779476,
+    "ms": 1026.7370319999998
+   },
+   "final_ratio": 1.0000000024310887,
+   "folds": 0,
+   "turn": 29.195253930490107,
+   "total_iters": 70
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 59,
+    "evals": 296,
+    "sdf": 44776,
+    "ms": 43.407986000005394
+   },
+   "final_ratio": 1.0000000900518442,
+   "folds": 0,
+   "turn": 4.182472555517313,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 52,
+    "evals": 248,
+    "sdf": 59624,
+    "ms": 32.25368900001513
+   },
+   "final_ratio": 1.0000000000000107,
+   "folds": 0,
+   "turn": 1.4918363343932153,
+   "total_iters": 60
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 35,
+    "evals": 197,
+    "sdf": 48778,
+    "ms": 25.15126399998735
+   },
+   "final_ratio": 1.0000000000131826,
+   "folds": 0,
+   "turn": 4.1050157345779565,
+   "total_iters": 39
+  }
+ },
+ "45": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 37,
+    "evals": 9176,
+    "sdf": 2643640,
+    "ms": 956.0882659999947
+   },
+   "final_ratio": 0.9999999999999142,
+   "folds": 16,
+   "turn": 149.30002083118322,
+   "total_iters": 43
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 83,
+    "evals": 10529,
+    "sdf": 3034154,
+    "ms": 1243.6719020000169
+   },
+   "final_ratio": 1.0000000055565246,
+   "folds": 8,
+   "turn": 177.10859280435474,
+   "total_iters": 95
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 59,
+    "evals": 278,
+    "sdf": 43732,
+    "ms": 44.88448499998299
+   },
+   "final_ratio": 1.0000000080210858,
+   "folds": 0,
+   "turn": 4.996720442151442,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 52,
+    "evals": 234,
+    "sdf": 55564,
+    "ms": 32.47155299999349
+   },
+   "final_ratio": 0.9999999999999142,
+   "folds": 0,
+   "turn": 2.2807402418109803,
+   "total_iters": 57
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 17,
+    "evals": 131,
+    "sdf": 33814,
+    "ms": 16.161589000006416
+   },
+   "final_ratio": 0.9999999999999163,
+   "folds": 0,
+   "turn": 5.247886648681492,
+   "total_iters": 21
+  }
+ },
+ "46": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 37,
+    "evals": 11038,
+    "sdf": 3185012,
+    "ms": 1182.8094980000117
+   },
+   "final_ratio": 0.9999999999999912,
+   "folds": 0,
+   "turn": 50.719089824752416,
+   "total_iters": 45
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 70,
+    "evals": 11315,
+    "sdf": 3264878,
+    "ms": 1199.3683930000145
+   },
+   "final_ratio": 1.0000000000001548,
+   "folds": 0,
+   "turn": 20.46151568081195,
+   "total_iters": 73
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 184,
+    "evals": 828,
+    "sdf": 135024,
+    "ms": 136.90622299998267
+   },
+   "final_ratio": 1.0000000290229012,
+   "folds": 0,
+   "turn": 3.519920310957505,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 37,
+    "evals": 252,
+    "sdf": 64264,
+    "ms": 39.720082999991746
+   },
+   "final_ratio": 1.0000000000000926,
+   "folds": 0,
+   "turn": 1.7221542068825015,
+   "total_iters": 42
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 34,
+    "evals": 237,
+    "sdf": 60610,
+    "ms": 45.110093000005236
+   },
+   "final_ratio": 0.9999999999999766,
+   "folds": 0,
+   "turn": 1.723992114615059,
+   "total_iters": 37
+  }
+ },
+ "47": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 18,
+    "evals": 2596,
+    "sdf": 747968,
+    "ms": 312.3523950000049
+   },
+   "final_ratio": 0.9999999999999837,
+   "folds": 0,
+   "turn": 37.518745416180636,
+   "total_iters": 24
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 70,
+    "evals": 5371,
+    "sdf": 1541118,
+    "ms": 570.8699460000162
+   },
+   "final_ratio": 1.0000000001440839,
+   "folds": 0,
+   "turn": 45.19162915434715,
+   "total_iters": 87
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 32,
+    "evals": 174,
+    "sdf": 26564,
+    "ms": 28.291937999995298
+   },
+   "final_ratio": 1.0000003069720178,
+   "folds": 0,
+   "turn": 2.9325440338189273,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 27,
+    "evals": 155,
+    "sdf": 38454,
+    "ms": 19.175614000005226
+   },
+   "final_ratio": 1.0000000000054885,
+   "folds": 0,
+   "turn": 0.9162667056165152,
+   "total_iters": 30
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 18,
+    "evals": 105,
+    "sdf": 26042,
+    "ms": 13.327021999998578
+   },
+   "final_ratio": 1.0000000000023175,
+   "folds": 0,
+   "turn": 0.9163025141348028,
+   "total_iters": 21
+  }
+ },
+ "48": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 15,
+    "evals": 2910,
+    "sdf": 837868,
+    "ms": 317.9823690000205
+   },
+   "final_ratio": 1.000000000009145,
+   "folds": 0,
+   "turn": 24.44491433092959,
+   "total_iters": 18
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 13,
+    "evals": 1763,
+    "sdf": 508022,
+    "ms": 207.79213799997365
+   },
+   "final_ratio": 1.000000990036693,
+   "folds": 0,
+   "turn": 24.44491433092959,
+   "total_iters": 15
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 83,
+    "evals": 387,
+    "sdf": 62582,
+    "ms": 95.21849899999779
+   },
+   "final_ratio": 1.000000120602441,
+   "folds": 0,
+   "turn": 2.6807780124458698,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 15,
+    "evals": 76,
+    "sdf": 18328,
+    "ms": 16.525204000004123
+   },
+   "final_ratio": 1.0000000000424647,
+   "folds": 0,
+   "turn": 0.32721288750161215,
+   "total_iters": 17
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 15,
+    "evals": 76,
+    "sdf": 18328,
+    "ms": 16.525204000004123
+   },
+   "final_ratio": 1.0000000000424647,
+   "folds": 0,
+   "turn": 0.32721288750161215,
+   "total_iters": 17
+  }
+ },
+ "49": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 29,
+    "evals": 6564,
+    "sdf": 1889176,
+    "ms": 749.7481519999951
+   },
+   "final_ratio": 0.9999999999998687,
+   "folds": 2,
+   "turn": 98.08105764731373,
+   "total_iters": 34
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 94,
+    "evals": 6776,
+    "sdf": 1943232,
+    "ms": 775.7071579999888
+   },
+   "final_ratio": 0.9999999999998803,
+   "folds": 6,
+   "turn": 161.67028156396347,
+   "total_iters": 98
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 42,
+    "evals": 194,
+    "sdf": 31204,
+    "ms": 38.39949999999703
+   },
+   "final_ratio": 1.0000000408555059,
+   "folds": 0,
+   "turn": 4.689903549390511,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 37,
+    "evals": 181,
+    "sdf": 43674,
+    "ms": 26.335408999983656
+   },
+   "final_ratio": 1.0000000000014428,
+   "folds": 0,
+   "turn": 1.9858744120575083,
+   "total_iters": 52
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 37,
+    "evals": 181,
+    "sdf": 43674,
+    "ms": 26.335408999983656
+   },
+   "final_ratio": 1.0000000000014428,
+   "folds": 0,
+   "turn": 1.9858744120575083,
+   "total_iters": 52
+  }
+ },
+ "50": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 54,
+    "evals": 9960,
+    "sdf": 2870072,
+    "ms": 1384.998550000006
+   },
+   "final_ratio": 0.9999999999999064,
+   "folds": 0,
+   "turn": 65.48361768871392,
+   "total_iters": 63
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 120,
+    "evals": 10781,
+    "sdf": 3098418,
+    "ms": 1246.1021340000116
+   },
+   "final_ratio": 1.0000000000017093,
+   "folds": 0,
+   "turn": 31.80804289231534,
+   "total_iters": 124
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 85,
+    "evals": 389,
+    "sdf": 63162,
+    "ms": 66.81882800000949
+   },
+   "final_ratio": 1.0000000152034128,
+   "folds": 0,
+   "turn": 5.924719199365123,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 70,
+    "evals": 565,
+    "sdf": 147378,
+    "ms": 92.00295900001265
+   },
+   "final_ratio": 0.9999999999999211,
+   "folds": 0,
+   "turn": 4.747184695164961,
+   "total_iters": 76
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 70,
+    "evals": 565,
+    "sdf": 147378,
+    "ms": 92.00295900001265
+   },
+   "final_ratio": 0.9999999999999211,
+   "folds": 0,
+   "turn": 4.747184695164961,
+   "total_iters": 76
+  }
+ },
+ "51": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 35,
+    "evals": 6328,
+    "sdf": 1823056,
+    "ms": 751.2918059999834
+   },
+   "final_ratio": 0.9999999999999266,
+   "folds": 2,
+   "turn": 103.70987573407028,
+   "total_iters": 42
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 93,
+    "evals": 4878,
+    "sdf": 1393508,
+    "ms": 594.8778679999975
+   },
+   "final_ratio": 0.9999999999999287,
+   "folds": 6,
+   "turn": 152.112734158151,
+   "total_iters": 102
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 111,
+    "evals": 476,
+    "sdf": 80272,
+    "ms": 86.90754900001707
+   },
+   "final_ratio": 1.00000000057693,
+   "folds": 0,
+   "turn": 8.554046996262574,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 3,
+    "evals": 14,
+    "sdf": 3132,
+    "ms": 2.420674000006784
+   },
+   "final_ratio": 0.13301968901550879,
+   "folds": 0,
+   "turn": 3.9691954225455834,
+   "total_iters": 290
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 3,
+    "evals": 14,
+    "sdf": 3132,
+    "ms": 2.420674000006784
+   },
+   "final_ratio": 0.13301968901550879,
+   "folds": 0,
+   "turn": 3.9691954225455834,
+   "total_iters": 290
+  }
+ },
+ "52": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 16,
+    "evals": 2738,
+    "sdf": 789380,
+    "ms": 280.44550399999935
+   },
+   "final_ratio": 1.0000000000124527,
+   "folds": 0,
+   "turn": 28.778444990356927,
+   "total_iters": 20
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 37,
+    "evals": 4698,
+    "sdf": 1353604,
+    "ms": 631.8022389999953
+   },
+   "final_ratio": 1.0000000000038782,
+   "folds": 0,
+   "turn": 17.019723222852203,
+   "total_iters": 40
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 33,
+    "evals": 151,
+    "sdf": 24998,
+    "ms": 24.444227000003593
+   },
+   "final_ratio": 1.0000000136388483,
+   "folds": 0,
+   "turn": 2.5435729038998955,
+   "total_iters": 144
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 12,
+    "evals": 51,
+    "sdf": 11774,
+    "ms": 6.723238999995829
+   },
+   "final_ratio": 1.0000000000000238,
+   "folds": 0,
+   "turn": 0.7313293609676742,
+   "total_iters": 16
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 12,
+    "evals": 51,
+    "sdf": 11774,
+    "ms": 6.723238999995829
+   },
+   "final_ratio": 1.0000000000000238,
+   "folds": 0,
+   "turn": 0.7313293609676742,
+   "total_iters": 16
+  }
+ },
+ "53": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 10,
+    "evals": 1746,
+    "sdf": 503556,
+    "ms": 230.02613099998825
+   },
+   "final_ratio": 1.0000000000001146,
+   "folds": 0,
+   "turn": 2.367926179070875,
+   "total_iters": 14
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 7,
+    "evals": 1023,
+    "sdf": 294814,
+    "ms": 158.16418199997884
+   },
+   "final_ratio": 1.0000000013423278,
+   "folds": 0,
+   "turn": 3.5324025978373728,
+   "total_iters": 8
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 57,
+    "evals": 307,
+    "sdf": 45878,
+    "ms": 42.84728100000734
+   },
+   "final_ratio": 1.000002964583837,
+   "folds": 0,
+   "turn": 3.2407031644885507,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 3,
+    "evals": 18,
+    "sdf": 4292,
+    "ms": 3.5480450000022756
+   },
+   "final_ratio": 0.9999999999999579,
+   "folds": 0,
+   "turn": 0.06004284211413451,
+   "total_iters": 4
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 3,
+    "evals": 18,
+    "sdf": 4292,
+    "ms": 3.5480450000022756
+   },
+   "final_ratio": 0.9999999999999579,
+   "folds": 0,
+   "turn": 0.06004284211413451,
+   "total_iters": 4
+  }
+ },
+ "54": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 44,
+    "evals": 11696,
+    "sdf": 3377224,
+    "ms": 1235.3345020000006
+   },
+   "final_ratio": 0.9999999999999579,
+   "folds": 0,
+   "turn": 43.00735059633239,
+   "total_iters": 50
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 80,
+    "evals": 10642,
+    "sdf": 3067388,
+    "ms": 1238.7725380000063
+   },
+   "final_ratio": 1.000000000000627,
+   "folds": 0,
+   "turn": 15.953898740807004,
+   "total_iters": 86
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 100,
+    "evals": 446,
+    "sdf": 72964,
+    "ms": 77.52291599999239
+   },
+   "final_ratio": 1.0000000185816305,
+   "folds": 0,
+   "turn": 3.4333278059756407,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 30,
+    "evals": 200,
+    "sdf": 50808,
+    "ms": 28.49622099998328
+   },
+   "final_ratio": 1.0000000000000258,
+   "folds": 0,
+   "turn": 2.881615741130023,
+   "total_iters": 38
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 30,
+    "evals": 200,
+    "sdf": 50808,
+    "ms": 28.49622099998328
+   },
+   "final_ratio": 1.0000000000000258,
+   "folds": 0,
+   "turn": 2.881615741130023,
+   "total_iters": 38
+  }
+ },
+ "55": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 31,
+    "evals": 9062,
+    "sdf": 2615452,
+    "ms": 1072.4079219999965
+   },
+   "final_ratio": 1.000000000000077,
+   "folds": 6,
+   "turn": 113.31899160588023,
+   "total_iters": 41
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 74,
+    "evals": 10383,
+    "sdf": 2993670,
+    "ms": 1325.8141739999871
+   },
+   "final_ratio": 1.0000000000013332,
+   "folds": 5,
+   "turn": 174.71743747429122,
+   "total_iters": 87
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 60,
+    "evals": 293,
+    "sdf": 45762,
+    "ms": 47.55269800000406
+   },
+   "final_ratio": 1.0000000010715726,
+   "folds": 0,
+   "turn": 5.023891859705114,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 42,
+    "evals": 195,
+    "sdf": 46574,
+    "ms": 25.36316399999805
+   },
+   "final_ratio": 1.0000000000000067,
+   "folds": 0,
+   "turn": 2.4200696310944747,
+   "total_iters": 57
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 42,
+    "evals": 195,
+    "sdf": 46574,
+    "ms": 25.36316399999805
+   },
+   "final_ratio": 1.0000000000000067,
+   "folds": 0,
+   "turn": 2.4200696310944747,
+   "total_iters": 57
+  }
+ },
+ "56": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 19,
+    "evals": 3790,
+    "sdf": 1090516,
+    "ms": 481.9696350000129
+   },
+   "final_ratio": 0.9999999999999349,
+   "folds": 0,
+   "turn": 43.74677416816029,
+   "total_iters": 24
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 36,
+    "evals": 4229,
+    "sdf": 1217826,
+    "ms": 493.96757299999194
+   },
+   "final_ratio": 0.9999999999997365,
+   "folds": 0,
+   "turn": 31.489442269667606,
+   "total_iters": 39
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 45,
+    "evals": 241,
+    "sdf": 35554,
+    "ms": 52.67570700002011
+   },
+   "final_ratio": 1.0000000435162062,
+   "folds": 0,
+   "turn": 2.2811824209732134,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 11,
+    "evals": 81,
+    "sdf": 20706,
+    "ms": 18.23763000001577
+   },
+   "final_ratio": 0.9999999999997086,
+   "folds": 0,
+   "turn": 0.7507946715954145,
+   "total_iters": 13
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 11,
+    "evals": 81,
+    "sdf": 20706,
+    "ms": 18.23763000001577
+   },
+   "final_ratio": 0.9999999999997086,
+   "folds": 0,
+   "turn": 0.7507946715954145,
+   "total_iters": 13
+  }
+ },
+ "57": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 30,
+    "evals": 7836,
+    "sdf": 2260376,
+    "ms": 994.4973899999923
+   },
+   "final_ratio": 0.999999999999969,
+   "folds": 0,
+   "turn": 24.610476917154458,
+   "total_iters": 37
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 55,
+    "evals": 8509,
+    "sdf": 2454618,
+    "ms": 1002.6209780000102
+   },
+   "final_ratio": 1.0000000000804259,
+   "folds": 0,
+   "turn": 21.0357677886117,
+   "total_iters": 58
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 78,
+    "evals": 349,
+    "sdf": 57130,
+    "ms": 54.59326600001191
+   },
+   "final_ratio": 1.0000000033072518,
+   "folds": 0,
+   "turn": 2.3166608153688455,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 21,
+    "evals": 133,
+    "sdf": 33466,
+    "ms": 17.48013600001741
+   },
+   "final_ratio": 1.0000000000001075,
+   "folds": 0,
+   "turn": 1.6548013120869618,
+   "total_iters": 24
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 21,
+    "evals": 133,
+    "sdf": 33466,
+    "ms": 17.48013600001741
+   },
+   "final_ratio": 1.0000000000001075,
+   "folds": 0,
+   "turn": 1.6548013120869618,
+   "total_iters": 24
+  }
+ },
+ "58": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 27,
+    "evals": 6114,
+    "sdf": 1763316,
+    "ms": 688.3162889999994
+   },
+   "final_ratio": 0.9999999999999968,
+   "folds": 4,
+   "turn": 100.09944046671949,
+   "total_iters": 34
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 64,
+    "evals": 8976,
+    "sdf": 2588424,
+    "ms": 1090.1662200000146
+   },
+   "final_ratio": 1.0000000000040126,
+   "folds": 5,
+   "turn": 101.48180108614251,
+   "total_iters": 67
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 72,
+    "evals": 340,
+    "sdf": 54056,
+    "ms": 58.81816600000889
+   },
+   "final_ratio": 1.0000000112061893,
+   "folds": 0,
+   "turn": 5.066858419913868,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 60,
+    "evals": 293,
+    "sdf": 70818,
+    "ms": 40.48371900000802
+   },
+   "final_ratio": 1.0000000000000056,
+   "folds": 0,
+   "turn": 2.0272464862094335,
+   "total_iters": 67
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 63,
+    "evals": 285,
+    "sdf": 67802,
+    "ms": 37.63214800000014
+   },
+   "final_ratio": 1.0000000000000053,
+   "folds": 24,
+   "turn": 16.203444914470126,
+   "total_iters": 67
+  }
+ },
+ "59": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 24,
+    "evals": 6072,
+    "sdf": 1753688,
+    "ms": 745.910226999996
+   },
+   "final_ratio": 0.999999999999902,
+   "folds": 0,
+   "turn": 54.195118903798814,
+   "total_iters": 33
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 42,
+    "evals": 9017,
+    "sdf": 2605418,
+    "ms": 1193.6742299999992
+   },
+   "final_ratio": 1.0000000000005658,
+   "folds": 0,
+   "turn": 22.649872322465804,
+   "total_iters": 47
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 126,
+    "evals": 574,
+    "sdf": 93380,
+    "ms": 89.0489260000038
+   },
+   "final_ratio": 1.000000007685365,
+   "folds": 0,
+   "turn": 4.1125424015874925,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 19,
+    "evals": 139,
+    "sdf": 35670,
+    "ms": 30.403908000010915
+   },
+   "final_ratio": 0.9999999999998986,
+   "folds": 0,
+   "turn": 3.042858742744016,
+   "total_iters": 24
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 19,
+    "evals": 139,
+    "sdf": 35670,
+    "ms": 30.403908000010915
+   },
+   "final_ratio": 0.9999999999998986,
+   "folds": 0,
+   "turn": 3.042858742744016,
+   "total_iters": 24
+  }
+ }
+}

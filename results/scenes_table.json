@@ -1,0 +1,83 @@
+{
+ "plain m=4": {
+  "success": 0.0,
+  "iters": null,
+  "evals": null,
+  "sdf": null,
+  "final_ratio": 1.5382184235398308,
+  "turn": 119.8215181707026,
+  "folds": 0.6
+ },
+ "plain m=20": {
+  "success": 0.0,
+  "iters": null,
+  "evals": null,
+  "sdf": null,
+  "final_ratio": 1.3441953410863012,
+  "turn": 119.8215181707026,
+  "folds": 0.6
+ },
+ "SciPy L-BFGS-B m=4": {
+  "success": 0.0,
+  "iters": null,
+  "evals": null,
+  "sdf": null,
+  "final_ratio": 1.692930766280347,
+  "turn": 132.06139031526126,
+  "folds": 0.6166666666666667
+ },
+ "proposed m=4": {
+  "success": 0.9833333333333333,
+  "iters": 67.0,
+  "evals": 310.0,
+  "sdf": 49706.0,
+  "final_ratio": 1.0000000071042972,
+  "turn": 4.241099645857243,
+  "folds": 0.05
+ },
+ "proposed, no gamma scaling": {
+  "success": 0.95,
+  "iters": 46.0,
+  "evals": 288.0,
+  "sdf": 39208.0,
+  "final_ratio": 1.0000000001997784,
+  "turn": 14.40858811175977,
+  "folds": 0.16666666666666666
+ },
+ "proposed + Powell damping": {
+  "success": 0.9833333333333333,
+  "iters": 66.0,
+  "evals": 324.0,
+  "sdf": 50866.0,
+  "final_ratio": 1.0000000058874006,
+  "turn": 4.241099645857243,
+  "folds": 0.05
+ },
+ "proposed + obstacle GN term in M": {
+  "success": 0.9833333333333333,
+  "iters": 31.0,
+  "evals": 149.0,
+  "sdf": 23708.0,
+  "final_ratio": 1.0000000000105524,
+  "turn": 20.167150226990472,
+  "folds": 0.08333333333333333
+ },
+ "plain m=4, max_step 0.1": {
+  "success": 0.0,
+  "iters": null,
+  "evals": null,
+  "sdf": null,
+  "final_ratio": 1.5843953793224608,
+  "turn": 35.08456050544695,
+  "folds": 0.31666666666666665
+ },
+ "proposed m=4, max_step 0.1": {
+  "success": 0.9833333333333333,
+  "iters": 69.0,
+  "evals": 371.0,
+  "sdf": 55506.0,
+  "final_ratio": 1.0000000047410031,
+  "turn": 5.3144661050433095,
+  "folds": 0.0
+ }
+}

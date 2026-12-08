@@ -1,0 +1,151 @@
+{
+ "w_obs=20": {
+  "fstar": 0.011396086050228882,
+  "table": {
+   "plain m=4": {
+    "reached": {
+     "iters": 1285,
+     "evals": 5206,
+     "sdf": 901204,
+     "ms": 687.685063999993
+    },
+    "final_gap": 0.0002627343913488289,
+    "final_gn": 6.471401530403325e-06,
+    "total_iters": 6000,
+    "ms_per_iter": 0.7492906198333316
+   },
+   "plain m=20": {
+    "reached": {
+     "iters": 1481,
+     "evals": 5967,
+     "sdf": 1034430,
+     "ms": 789.500382
+    },
+    "final_gap": 0.00026195525745542625,
+    "final_gn": 2.639291829330075e-06,
+    "total_iters": 6000,
+    "ms_per_iter": 0.8311369283333315
+   },
+   "SciPy L-BFGS-B m=4": {
+    "reached": {
+     "iters": 1247,
+     "evals": 2620,
+     "sdf": 455880,
+     "ms": 302.6372699999911
+    },
+    "final_gap": 0.00026181974381245254,
+    "final_gn": 3.3791577851929662e-06,
+    "total_iters": 3242,
+    "ms_per_iter": 0.2423069272054256
+   },
+   "SciPy L-BFGS-B m=20": {
+    "reached": {
+     "iters": 1906,
+     "evals": 3918,
+     "sdf": 681732,
+     "ms": 491.5279170000133
+    },
+    "final_gap": 4.8124200180410526e-09,
+    "final_gn": 3.5940029608065066e-06,
+    "total_iters": 3328,
+    "ms_per_iter": 0.25803866436298234
+   },
+   "proposed m=4": {
+    "reached": {
+     "iters": 66,
+     "evals": 279,
+     "sdf": 47270,
+     "ms": 33.113697999993974
+    },
+    "final_gap": 3.0199738265679343e-09,
+    "final_gn": 6.666941147050962e-06,
+    "total_iters": 600,
+    "ms_per_iter": 0.8194261899999825
+   },
+   "proposed m=20": {
+    "reached": {
+     "iters": 51,
+     "evals": 216,
+     "sdf": 36656,
+     "ms": 27.57002900000316
+    },
+    "final_gap": 0.0,
+    "final_gn": 9.534966447030675e-07,
+    "total_iters": 110,
+    "ms_per_iter": 0.6451749727272148
+   }
+  }
+ },
+ "w_obs=200": {
+  "fstar": 0.011420168459253328,
+  "table": {
+   "plain m=4": {
+    "reached": {
+     "iters": 1777,
+     "evals": 7201,
+     "sdf": 1245666,
+     "ms": 827.7179969999793
+    },
+    "final_gap": 3.183777763648976e-07,
+    "final_gn": 8.00973753638326e-06,
+    "total_iters": 6000,
+    "ms_per_iter": 0.6570209143333301
+   },
+   "plain m=20": {
+    "reached": {
+     "iters": 1464,
+     "evals": 5904,
+     "sdf": 1023584,
+     "ms": 775.8916909999982
+    },
+    "final_gap": 1.0091739666151511e-08,
+    "final_gn": 2.114062571337389e-06,
+    "total_iters": 6000,
+    "ms_per_iter": 0.7984861279999981
+   },
+   "SciPy L-BFGS-B m=4": {
+    "reached": {
+     "iters": 1420,
+     "evals": 2944,
+     "sdf": 512256,
+     "ms": 337.21606400001747
+    },
+    "final_gap": 1.513480896164765e-09,
+    "final_gn": 3.145464959096166e-06,
+    "total_iters": 3254,
+    "ms_per_iter": 0.24160592317148846
+   },
+   "SciPy L-BFGS-B m=20": {
+    "reached": {
+     "iters": 1372,
+     "evals": 2832,
+     "sdf": 492768,
+     "ms": 348.5161460000086
+    },
+    "final_gap": 0.0,
+    "final_gn": 3.17739397387479e-06,
+    "total_iters": 2715,
+    "ms_per_iter": 0.2533263123388593
+   },
+   "proposed m=4": {
+    "reached": {
+     "iters": 147,
+     "evals": 678,
+     "sdf": 109388,
+     "ms": 76.0067539999909
+    },
+    "final_gap": 9.237100417891497e-08,
+    "final_gn": 9.199043048529252e-05,
+    "total_iters": 600,
+    "ms_per_iter": 0.7463515749999772
+   },
+   "proposed m=20": {
+    "reached": null,
+    "final_gap": 0.0010694892957507918,
+    "final_gn": 2.3486709289719954e-06,
+    "total_iters": 600,
+    "ms_per_iter": 0.9663789599999953
+   }
+  }
+ }
+}

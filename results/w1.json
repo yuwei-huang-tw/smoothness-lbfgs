@@ -1,0 +1,37 @@
+{
+ "plain L-BFGS m=4": {
+  "iters": 1322,
+  "evals": 5377,
+  "max_infl": 16,
+  "total_iters": 4000,
+  "final": 1.7148928684784021e-09
+ },
+ "plain L-BFGS m=20": {
+  "iters": 562,
+  "evals": 2277,
+  "max_infl": 14,
+  "total_iters": 4000,
+  "final": 7.903198867536025e-09
+ },
+ "preconditioned, ridge 1e-2": {
+  "iters": 8,
+  "evals": 34,
+  "max_infl": 2,
+  "total_iters": 68,
+  "final": 1.1539727063441694e-18
+ },
+ "preconditioned, ridge 1e-4": {
+  "iters": 3,
+  "evals": 14,
+  "max_infl": 0,
+  "total_iters": 7,
+  "final": 1.1741976049051542e-25
+ },
+ "preconditioned, ridge 1e-8": {
+  "iters": 1,
+  "evals": 6,
+  "max_infl": 0,
+  "total_iters": 3,
+  "final": 3.8640512312536844e-27
+ }
+}

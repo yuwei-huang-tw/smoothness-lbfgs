@@ -1,0 +1,56 @@
+{
+ "A2|plain L-BFGS m=4": {
+  "iters": 2709,
+  "total": 3000,
+  "deepest_dip": -0.3417194543357037,
+  "points_moving_down": 28,
+  "front_k10": 25,
+  "front_k50": 22,
+  "front_k150": 14
+ },
+ "A2|plain L-BFGS m=20": {
+  "iters": 795,
+  "total": 3000,
+  "deepest_dip": -0.3778652574351354,
+  "points_moving_down": 28,
+  "front_k10": 26,
+  "front_k50": 21,
+  "front_k150": 12
+ },
+ "A2|preconditioned m=4, ridge 1e-2": {
+  "iters": 8,
+  "total": 103,
+  "deepest_dip": -0.226536149117397,
+  "points_moving_down": 21,
+  "front_k10": 1,
+  "front_k50": 1,
+  "front_k150": 1
+ },
+ "J2|plain L-BFGS m=4": {
+  "iters": 386,
+  "total": 3000,
+  "deepest_dip": -0.20965269065508754,
+  "points_moving_down": 28,
+  "front_k10": 27,
+  "front_k50": 25,
+  "front_k150": 24
+ },
+ "J2|plain L-BFGS m=20": {
+  "iters": 336,
+  "total": 3000,
+  "deepest_dip": -0.5464889769597789,
+  "points_moving_down": 28,
+  "front_k10": 27,
+  "front_k50": 25,
+  "front_k150": 24
+ },
+ "J2|preconditioned m=4, ridge 1e-2": {
+  "iters": 1,
+  "total": 1273,
+  "deepest_dip": -0.5423973957463063,
+  "points_moving_down": 25,
+  "front_k10": 10,
+  "front_k50": 10,
+  "front_k150": 10
+ }
+}

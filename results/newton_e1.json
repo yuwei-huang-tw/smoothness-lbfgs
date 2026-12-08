@@ -1,0 +1,121 @@
+{
+ "w_obs=20": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 27,
+    "evals": 4304,
+    "sdf": 1238416,
+    "ms": 465.0234079999933
+   },
+   "final_ratio": 1.000261813859696,
+   "folds": 2,
+   "turn": 110.67950890781574,
+   "total_iters": 34
+  },
+  "trust-ncg (scipy)": {
+   "work": {
+    "iters": 78,
+    "evals": 4751,
+    "sdf": 1359694,
+    "ms": 545.8902840000021
+   },
+   "final_ratio": 1.0002618138601205,
+   "folds": 8,
+   "turn": 157.8316893130021,
+   "total_iters": 86
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 66,
+    "evals": 279,
+    "sdf": 47270,
+    "ms": 72.59018300000264
+   },
+   "final_ratio": 1.000000005736884,
+   "folds": 0,
+   "turn": 6.3874997654456935,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 20,
+    "evals": 118,
+    "sdf": 29348,
+    "ms": 25.37561099999408
+   },
+   "final_ratio": 0.9999999999991026,
+   "folds": 0,
+   "turn": 2.880259391264104,
+   "total_iters": 25
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 30,
+    "evals": 123,
+    "sdf": 28478,
+    "ms": 16.016419000003168
+   },
+   "final_ratio": 0.8604176771162463,
+   "folds": 18,
+   "turn": 10.130371640345963,
+   "total_iters": 65
+  }
+ },
+ "w_obs=200": {
+  "Newton-CG (scipy)": {
+   "work": {
+    "iters": 57,
+    "evals": 10524,
+    "sdf": 3023888,
+    "ms": 1115.397926
+   },
+   "final_ratio": 0.9999999910499634,
+   "folds": 8,
+   "turn": 178.28222022977363,
+   "total_iters": 64
+  },
+  "trust-ncg (scipy)": {
+   "work": null,
+   "final_ratio": 26.512752070477354,
+   "folds": 8,
+   "turn": 177.6022435155298,
+   "total_iters": 300
+  },
+  "proposed L-BFGS m=4": {
+   "work": {
+    "iters": 147,
+    "evals": 678,
+    "sdf": 109388,
+    "ms": 123.87740700000194
+   },
+   "final_ratio": 1.0000001578854174,
+   "folds": 0,
+   "turn": 6.790521362287113,
+   "total_iters": 300
+  },
+  "TR Newton-PCG, fixed setting": {
+   "work": {
+    "iters": 73,
+    "evals": 470,
+    "sdf": 119132,
+    "ms": 64.60496900000123
+   },
+   "final_ratio": 1.0005252669320148,
+   "folds": 0,
+   "turn": 2.875059557440766,
+   "total_iters": 77
+  },
+  "TR Newton-PCG, best of 6 (oracle)": {
+   "work": {
+    "iters": 73,
+    "evals": 470,
+    "sdf": 119132,
+    "ms": 64.60496900000123
+   },
+   "final_ratio": 1.0005252669320148,
+   "folds": 0,
+   "turn": 2.875059557440766,
+   "total_iters": 77
+  }
+ }
+}
