@@ -10,7 +10,7 @@
 
 Trajectory optimization with a smoothness penalty and a signed-distance-field (SDF) obstacle penalty often shows a **waving effect** with L-BFGS: after the string escapes an obstacle through a hard penalty it keeps a sharp angle, and the smoothness term removes that angle very slowly, leaving waves that persist for hundreds or thousands of iterations. These notes look at the effect and at one remedy: the exact, constant Hessian of the smoothness term, regularized by a ridge $\rho$ and scaled by the usual secant factor $\gamma$, used as the initial matrix of L-BFGS,
 
-$$H_0 = \gamma\,(H_s + \rho I)^{-1}.$$
+$$H_0 = \gamma (H_s + \rho I)^{-1}.$$
 
 For a right-angle corner (a horizontal chain meeting a vertical chain) under an acceleration-squared penalty, plain L-BFGS ($m=4$) needs 2,709 iterations to reduce the cost a thousandfold while a wave of displacement travels along the chain; the preconditioned version needs 8 (386 against 1 with a jerk-squared penalty). After escaping an obstacle, plain L-BFGS needs 1,263 to more than 8,000 further iterations as the penalty hardens from 20 to 20,000, against 59 to 268 for the preconditioned version (one plateau just above the target).
 
@@ -50,28 +50,28 @@ The obstacle term is often available only as values and gradients (a neural fiel
 A 2-D path has $N$ waypoints $p_0,\dots,p_{N-1}$; the endpoints are fixed and the $n=2(N-2)$ interior coordinates form the vector $x$. The cost is $f=f_s+f_o$ with
 
 $$
-f_s=\tfrac12\,w_{\rm acc}\sum_i\lVert p_{i+1}-2p_i+p_{i-1}\rVert^2\;\Big(+\tfrac12\,w_{\rm vel}\sum_i\lVert p_{i+1}-p_i\rVert^2\Big),
+f_s=\tfrac12 w_{\rm acc}\sum_i\lVert p_{i+1}-2p_i+p_{i-1}\rVert^2\;\Big(+\tfrac12 w_{\rm vel}\sum_i\lVert p_{i+1}-p_i\rVert^2\Big),
 \qquad
-f_o=\tfrac12\,w_{\rm obs}\sum_i\max\big(0,\;\delta-\phi(p_i)\big)^2 ,
+f_o=\tfrac12 w_{\rm obs}\sum_i\max\big(0,\;\delta-\phi(p_i)\big)^2 ,
 $$
 
 where $\phi$ is the SDF and $\delta$ the margin. A jerk-squared variant replaces the second difference by the third difference.
 
-$f_s$ is exactly quadratic with a constant, banded Hessian $H_s$. The obstacle term has gradient $-w_{\rm obs}\,\mathrm{pen}\,\nabla\phi$ and Hessian
+$f_s$ is exactly quadratic with a constant, banded Hessian $H_s$. The obstacle term has gradient $-w_{\rm obs} \mathrm{pen} \nabla\phi$ and Hessian
 
 $$
-H_o=w_{\rm obs}\sum_{\rm active}\Big[\nabla\phi\,\nabla\phi^\top-(\delta-\phi)\,\nabla^2\phi\Big].
+H_o=w_{\rm obs}\sum_{\rm active}\Big[\nabla\phi \nabla\phi^\top-(\delta-\phi) \nabla^2\phi\Big].
 $$
 
 It is nonzero only at active waypoints ($\phi<\delta$) and is not positive semi-definite, because the second part has negative tangential curvature. The full Hessian is $H=H_s+H_o$. For $N=60$ and $w_{\rm acc}=20$, $H_s$ has eigenvalues from $1.6\times10^{-4}$ to $3.2\times10^{2}$ (condition number $2.0\times10^{6}$); the smallest eigenvalue scales like $(\pi/N)^4$.
 
 Three kinds of work are counted: function evaluations, gradient evaluations, and SDF point queries. The gradient of $\phi$ is taken by central differences (4 extra queries per waypoint), so the SDF is treated as a black box.
 
-**Benchmark.** $N=60$, start $(0,0)$, goal $(10,0)$, circular obstacles $(5,\,0.15,\,r=1.4)$ and $(7.8,\,-2.2,\,r=0.9)$, $\delta=0.5$, $w_{\rm acc}=20$, $w_{\rm obs}\in\{20,200\}$, straight-line initialization. Wolfe line search ($c_1=10^{-4}$, $c_2=0.9$, step $\le1$) and a cap of $0.5$ on the largest per-waypoint displacement. A run is called converged when its cost is within a relative gap of $10^{-3}$ of the best cost found by any run on that scene.
+**Benchmark.** $N=60$, start $(0,0)$, goal $(10,0)$, circular obstacles $(5, 0.15, r=1.4)$ and $(7.8, -2.2, r=0.9)$, $\delta=0.5$, $w_{\rm acc}=20$, $w_{\rm obs}\in\{20,200\}$, straight-line initialization. Wolfe line search ($c_1=10^{-4}$, $c_2=0.9$, step $\le1$) and a cap of $0.5$ on the largest per-waypoint displacement. A run is called converged when its cost is within a relative gap of $10^{-3}$ of the best cost found by any run on that scene.
 
 ### 2.1 The waving problem
 
-A hard obstacle penalty (large $w_{\rm obs}$) pushes the string out of the field within a few iterations and leaves a sharp angle at the margin. A sharp angle has energy at all wavenumbers: the short wavelengths relax fast, and what remains is a long-wavelength error that relaxes slowly. For a quadratic $f=\tfrac12 x^\top H_s x$ with modes of curvature $\lambda_k=w\,(k\pi/N)^4$, one gradient step of length $1/\lambda_{\max}$ multiplies mode $k$ by $1-\lambda_k/\lambda_{\max}$. With $N=60$ and $w=20$, $\lambda_{\max}=320$ and $\lambda_1=1.6\times10^{-4}$, so the longest mode loses a fraction $5\times10^{-7}$ of its amplitude per step and the fifth mode 625 times more. L-BFGS with $m=4$ accelerates this, but it has to rebuild the information about these modes from a few $(s,y)$ pairs, which mix directions and leave oscillating remainders: the waves. Counting inflection points of the path (sign changes of the second difference) gives a simple measure of waving. A relaxed path has 0 to 2; the waves have up to 19 (Section 6.7).
+A hard obstacle penalty (large $w_{\rm obs}$) pushes the string out of the field within a few iterations and leaves a sharp angle at the margin. A sharp angle has energy at all wavenumbers: the short wavelengths relax fast, and what remains is a long-wavelength error that relaxes slowly. For a quadratic $f=\tfrac12 x^\top H_s x$ with modes of curvature $\lambda_k=w (k\pi/N)^4$, one gradient step of length $1/\lambda_{\max}$ multiplies mode $k$ by $1-\lambda_k/\lambda_{\max}$. With $N=60$ and $w=20$, $\lambda_{\max}=320$ and $\lambda_1=1.6\times10^{-4}$, so the longest mode loses a fraction $5\times10^{-7}$ of its amplitude per step and the fifth mode 625 times more. L-BFGS with $m=4$ accelerates this, but it has to rebuild the information about these modes from a few $(s,y)$ pairs, which mix directions and leave oscillating remainders: the waves. Counting inflection points of the path (sign changes of the second difference) gives a simple measure of waving. A relaxed path has 0 to 2; the waves have up to 19 (Section 6.7).
 
 With a preconditioner $M$ the same unit step multiplies mode $k$ by $1-\lambda_k/(\lambda_k+\rho)=\rho/(\lambda_k+\rho)$. Modes with $\lambda_k\gg\rho$ vanish in one step, and only the modes with $\lambda_k<\rho$ (about $(N/\pi)(\rho/w)^{1/4}$ per coordinate, Section 5.2) are left to the memory.
 
@@ -79,25 +79,25 @@ With a preconditioner $M$ the same unit step multiplies mode $k$ by $1-\lambda_k
 
 $$\dots,\ (-3s,0),\ (-2s,0),\ (-s,0),\ (0,0),\ (0,2s),\ (0,4s),\ (0,6s),\ \dots$$
 
-with both ends fixed and the acceleration-squared penalty $\tfrac12 w\sum_i\lVert p_{i+1}-2p_i+p_{i-1}\rVert^2$. The second difference vanishes everywhere except at the corner, where it equals $c=(-s,\,2s)$. The gradient $w\,D_2^\top D_2\,p$ is therefore nonzero only at the corner and its two neighbours, and the forces (minus the gradient) are
+with both ends fixed and the acceleration-squared penalty $\tfrac12 w\sum_i\lVert p_{i+1}-2p_i+p_{i-1}\rVert^2$. The second difference vanishes everywhere except at the corner, where it equals $c=(-s, 2s)$. The gradient $w D_2^\top D_2 p$ is therefore nonzero only at the corner and its two neighbours, and the forces (minus the gradient) are
 
 | point | force |
 |---|---|
-| left neighbour | $(+1,\,-2)\;w s$ |
-| corner | $(-2,\,+4)\;w s$ |
-| upper neighbour | $(+1,\,-2)\;w s$ |
+| left neighbour | $(+1, -2)\;w s$ |
+| corner | $(-2, +4)\;w s$ |
+| upper neighbour | $(+1, -2)\;w s$ |
 
-The corner is pulled up and to the left, which pulls the horizontal chain upward, while its neighbours are pushed the opposite way, downward. The moved neighbours create second differences of opposite sign at their own neighbours, and each gradient evaluation can pass the alternating push-down / pull-up pattern on by only one stencil width (the rows of the Hessian are $(1,-4,6,-4,1)$). The result is a wave that runs away from the corner along both chains. A jerk-squared penalty spreads the same initial force over five points, $(-1,+4,-6,+4,-1)\times(+1,-2)\,ws$. Both force patterns were checked numerically on the 60-point path of Section 6.7.
+The corner is pulled up and to the left, which pulls the horizontal chain upward, while its neighbours are pushed the opposite way, downward. The moved neighbours create second differences of opposite sign at their own neighbours, and each gradient evaluation can pass the alternating push-down / pull-up pattern on by only one stencil width (the rows of the Hessian are $(1,-4,6,-4,1)$). The result is a wave that runs away from the corner along both chains. A jerk-squared penalty spreads the same initial force over five points, $(-1,+4,-6,+4,-1)\times(+1,-2) ws$. Both force patterns were checked numerically on the 60-point path of Section 6.7.
 
 **Relation to the chain fountain.** The force pattern has zero net force and zero net torque, as the internal forces of a stiff short rod do (the energy is invariant under rigid translations and rotations, so its gradient is force-free and torque-free; checked numerically for both penalties). This is the picture of the chain fountain, where the chain is treated as a sequence of short rigid rods: a pull on the end of the leading rod does not act through its centre, the rod rotates, and the reaction from the pile it rests on turns a horizontal pull into a vertical lift that then travels along the chain. In the discretized string the bending stiffness plays the role of the rod rigidity, a few neighbouring points act as one stiff piece, and the counter-force that moves the neighbours downward is the reaction. The analogy is qualitative: the string has no rods, and the wave comes from the fourth-order stencil.
 
 ## 3. Background: L-BFGS and preconditioning
 
-**Secant equation.** For $s=x_+-x$ and $y=g_+-g$ we have $y\approx Hs$, so an inverse-Hessian model $B$ should satisfy $By=s$. With $\sigma=1/(y^\top s)$ and $V=I-\sigma\,y\,s^\top$, the BFGS inverse update is
+**Secant equation.** For $s=x_+-x$ and $y=g_+-g$ we have $y\approx Hs$, so an inverse-Hessian model $B$ should satisfy $By=s$. With $\sigma=1/(y^\top s)$ and $V=I-\sigma y s^\top$, the BFGS inverse update is
 
-$$B_+=V^\top B\,V+\sigma\,s\,s^\top .$$
+$$B_+=V^\top B V+\sigma s s^\top .$$
 
-Since $Vy=0$, $B_+y=\sigma s\,(s^\top y)=s$ for any $B$, and $B_+$ stays positive definite whenever $s^\top y>0$ (guaranteed by a Wolfe search [3]).
+Since $Vy=0$, $B_+y=\sigma s (s^\top y)=s$ for any $B$, and $B_+$ stays positive definite whenever $s^\top y>0$ (guaranteed by a Wolfe search [3]).
 
 **Two-loop recursion.** L-BFGS [1, 2] keeps the last $m$ pairs and applies the update $m$ times to an initial matrix $H_0$:
 
@@ -130,7 +130,7 @@ while not converged:
 
 The cost per iteration is the usual $O(mn)$ of L-BFGS plus one or two banded solves (the second for $y^\top M^{-1}y$). Settings used in the experiments (from the ablations in Section 6.3): $\gamma$-scaling on, Powell damping [3] off (strong Wolfe already gives $s^\top y>0$), no obstacle term in $M$, $m=4$, and a ridge chosen from a desired decay length $\ell$ in waypoints,
 
-$$\rho=\frac{4\,w_{\rm acc}}{\ell^{4}}\qquad(\ell\approx10\text{ waypoints gives }\rho=10^{-2}\text{ at }w_{\rm acc}=20).$$
+$$\rho=\frac{4 w_{\rm acc}}{\ell^{4}}\qquad(\ell\approx10\text{ waypoints gives }\rho=10^{-2}\text{ at }w_{\rm acc}=20).$$
 
 Reference implementation: [`smooth_lbfgs.py`](smooth_lbfgs.py).
 
@@ -153,13 +153,13 @@ At the solution $\mathrm{cond}(H)=8.1\times10^{5}$ and $\mathrm{cond}(H_s)=2.0\t
 
 ### 5.2 The ridge: response function, low-pass filter, proximal weight
 
-**Response function.** $M$ is a linear operator, and the Newton-like step solves $M\delta=f$, so $\delta=M^{-1}f$. Column $k$ of $M^{-1}$ is the displacement of every waypoint when a unit force acts on waypoint $k$ alone: the Green's (response) function $G$. Away from the ends $M$ is translation-invariant, so $G$ depends on the offset $n=i-k$, and the preconditioned step is a convolution of the forces with it: $d_i=-\sum_k G(i-k)\,g_k$. The width of $G$ is the locality of the method; plain gradient descent has width zero. Fourier analysis gives
+**Response function.** $M$ is a linear operator, and the Newton-like step solves $M\delta=f$, so $\delta=M^{-1}f$. Column $k$ of $M^{-1}$ is the displacement of every waypoint when a unit force acts on waypoint $k$ alone: the Green's (response) function $G$. Away from the ends $M$ is translation-invariant, so $G$ depends on the offset $n=i-k$, and the preconditioned step is a convolution of the forces with it: $d_i=-\sum_k G(i-k) g_k$. The width of $G$ is the locality of the method; plain gradient descent has width zero. Fourier analysis gives
 
-$$G(n)=\frac1{2\pi}\int_{-\pi}^{\pi}\frac{e^{i\theta n}}{w\,(2-2\cos\theta)^2+\rho}\,d\theta .$$
+$$G(n)=\frac1{2\pi}\int_{-\pi}^{\pi}\frac{e^{i\theta n}}{w (2-2\cos\theta)^2+\rho} d\theta .$$
 
 In the continuum limit $w\theta^4+\rho$ has poles at $\pm\beta(1\pm i)$ with $\beta=(\rho/4w)^{1/4}$, so
 
-$$G(n)=\frac{e^{-\beta|n|}\,\big(\cos\beta|n|+\sin\beta|n|\big)}{8\,w\,\beta^{3}} .$$
+$$G(n)=\frac{e^{-\beta|n|} \big(\cos\beta|n|+\sin\beta|n|\big)}{8 w \beta^{3}} .$$
 
 This is the deflection of a beam on an elastic (Winkler) foundation [12]: bending stiffness $w$ and a spring of stiffness $\rho$ at every waypoint. The e-fold decay length is $\ell=1/\beta=(4w/\rho)^{1/4}$ waypoints, followed by a small opposite-sign lobe (the cosine). Numerical check against the matrix inverse at $\rho=0.1$: $G(0)=0.94838$ (matrix) vs $0.94835$ (integral); $G(5)=0.51120$ vs $0.51114$; at $\rho=1$ both give $0.17165$ and $0.02723$.
 
@@ -173,17 +173,17 @@ This is the deflection of a beam on an elastic (Winkler) foundation [12]: bendin
 
 **Low-pass filter.** In Fourier space $M^{-1}$ multiplies a force component of wavenumber $\theta$ by
 
-$$\mathrm{gain}(\theta)=\frac{1}{w\,\theta^{4}+\rho}.$$
+$$\mathrm{gain}(\theta)=\frac{1}{w \theta^{4}+\rho}.$$
 
-For $\theta^4\gg\rho/w$ the gain falls as $\theta^{-4}$ (jagged forces hardly move the string); for $\theta^4\ll\rho/w$ it is flat at $1/\rho$. Without the ridge the gain keeps rising as $\theta\to0$, up to $1/\lambda_{\min}=6.2\times10^{3}$ here, which is an extremely strong boost of whole-string motions. So the ridge does not remove low frequencies; it puts a ceiling $1/\rho$ on their amplification. The corner is at $\theta_c=(\rho/w)^{1/4}$, i.e. wavelength $2\pi\,(w/\rho)^{1/4}$ waypoints, and $\beta=\theta_c/\sqrt2$. The number of modes per coordinate with $\lambda_k<\rho$ (those whose gain is capped) is about $(N/\pi)(\rho/w)^{1/4}$: measured 1, 2, 5, 8, 16 for $\rho=10^{-3}\dots10$ against a prediction of 1.6, 2.8, 5.0, 8.9, 15.8.
+For $\theta^4\gg\rho/w$ the gain falls as $\theta^{-4}$ (jagged forces hardly move the string); for $\theta^4\ll\rho/w$ it is flat at $1/\rho$. Without the ridge the gain keeps rising as $\theta\to0$, up to $1/\lambda_{\min}=6.2\times10^{3}$ here, which is an extremely strong boost of whole-string motions. So the ridge does not remove low frequencies; it puts a ceiling $1/\rho$ on their amplification. The corner is at $\theta_c=(\rho/w)^{1/4}$, i.e. wavelength $2\pi (w/\rho)^{1/4}$ waypoints, and $\beta=\theta_c/\sqrt2$. The number of modes per coordinate with $\lambda_k<\rho$ (those whose gain is capped) is about $(N/\pi)(\rho/w)^{1/4}$: measured 1, 2, 5, 8, 16 for $\rho=10^{-3}\dots10$ against a prediction of 1.6, 2.8, 5.0, 8.9, 15.8.
 
 **Proximal weight.** The ridge step minimizes
 
-$$g^\top\delta+\tfrac12\,\delta^\top H_s\,\delta+\tfrac{\rho}{2}\lVert\delta\rVert^2 ,$$
+$$g^\top\delta+\tfrac12 \delta^\top H_s \delta+\tfrac{\rho}{2}\lVert\delta\rVert^2 ,$$
 
 the last term penalizing leaving the current iterate (Levenberg–Marquardt damping [13], a proximal-point term [14]). Where the model has no curvature, $\delta=-g/\rho$, so $\rho$ is an inverse step length with units of curvature, the same as $w_{\rm obs}$.
 
-**Units.** Positions have units of length $L$, so $w$ and $\rho$ both carry cost$/L^2$ and $\rho/w$ is dimensionless. The length $\ell$ above is therefore a count of waypoints along the string, not metres; the waypoint spacing $\Delta s$ is the missing conversion. A discrete beam with spacing $\Delta s$ has $\kappa=w\,\Delta s^{3}$ and a foundation stiffness $k=\rho/\Delta s$ per unit length, giving $\ell_{\rm phys}=\Delta s\,(4w/\rho)^{1/4}$. The peak of $G$ does not depend on $\Delta s$.
+**Units.** Positions have units of length $L$, so $w$ and $\rho$ both carry cost$/L^2$ and $\rho/w$ is dimensionless. The length $\ell$ above is therefore a count of waypoints along the string, not metres; the waypoint spacing $\Delta s$ is the missing conversion. A discrete beam with spacing $\Delta s$ has $\kappa=w \Delta s^{3}$ and a foundation stiffness $k=\rho/\Delta s$ per unit length, giving $\ell_{\rm phys}=\Delta s (4w/\rho)^{1/4}$. The peak of $G$ does not depend on $\Delta s$.
 
 **Not a conditioning device.** The true Hessian has no $\rho$, so $M^{-1}H$ has eigenvalues $\lambda/(\lambda+\rho)$ on soft modes. At the solution the three obstacle outliers shrink from $8.5\times10^{3}$ ($\rho\to0$) to 251 ($\rho=10^{-2}$), 6.7 ($\rho=1$) and 1.4 ($\rho=10$), but a soft tail grows (3 eigenvalues below 0.5 at $\rho=10^{-2}$, 16 at $\rho=1$) and the overall condition number of $M^{-1}H$ stays between $6\times10^{3}$ and $3\times10^{4}$. The ridge trades large outliers for a soft tail and sets locality and a step ceiling.
 
@@ -191,7 +191,7 @@ the last term penalizing leaving the current iterate (Levenberg–Marquardt damp
 
 The scaled preconditioner is
 
-$$\gamma M^{-1}=\Big(\tfrac{w}{\gamma}\,D_2^\top D_2+\tfrac{\rho}{\gamma}\,I\Big)^{-1}:$$
+$$\gamma M^{-1}=\Big(\tfrac{w}{\gamma} D_2^\top D_2+\tfrac{\rho}{\gamma} I\Big)^{-1}:$$
 
 both $w$ and $\rho$ are divided by $\gamma$, so the ratio $\rho/w$, and with it $\beta$ and the shape of $G$, are unchanged. $\gamma$ only multiplies the response. The division of labour is therefore: $\rho/w$ sets the shape (locality), and $\gamma$ sets the amplitude by fitting the secant equation along the most recent step. A consequence is that $\gamma M^{-1}$ is invariant to $M\to cM$, so with $\gamma$-scaling on (after the first iteration) only the dimensionless ratio $\rho/w$ matters.
 
@@ -203,7 +203,7 @@ $M$ contains no obstacle stiffness, but the observed curvature along the steps d
 
 ### 5.4 Why the iteration count should not grow with $N$
 
-The identity-plus-low-rank structure (5.1) does not depend on $N$, while $\mathrm{cond}(H_s)$ grows like $N^4$, which is what plain L-BFGS suffers from. If the weights are scaled consistently with the discretization, $w_{\rm acc}=\kappa/\Delta s^{3}$ and $w_{\rm obs}=\nu\,\Delta s$, and the ridge from a fixed physical length, the number of active waypoints stays comparable across $N$ and the preconditioned problem should be roughly $N$-independent. Section 6.5 tests this.
+The identity-plus-low-rank structure (5.1) does not depend on $N$, while $\mathrm{cond}(H_s)$ grows like $N^4$, which is what plain L-BFGS suffers from. If the weights are scaled consistently with the discretization, $w_{\rm acc}=\kappa/\Delta s^{3}$ and $w_{\rm obs}=\nu \Delta s$, and the ridge from a fixed physical length, the number of active waypoints stays comparable across $N$ and the preconditioned problem should be roughly $N$-independent. Section 6.5 tests this.
 
 ## 6. Experiments
 
@@ -238,7 +238,7 @@ The figure shows iterates for plain and preconditioned L-BFGS at caps 0.5 and 0.
 
 ### 6.3 Random scenes and ablations
 
-60 random scenes (2 or 3 circles, radii 0.7 to 1.3, random positions, at least one penetrating the straight line, pairwise gaps of at least $2.4\,\delta$ so the SDF crease is outside the active band), 300 iterations per run, convergence at a $10^{-3}$ relative gap to the best cost found on that scene. Medians over scenes:
+60 random scenes (2 or 3 circles, radii 0.7 to 1.3, random positions, at least one penetrating the straight line, pairwise gaps of at least $2.4 \delta$ so the SDF crease is outside the active band), 300 iterations per run, convergence at a $10^{-3}$ relative gap to the best cost found on that scene. Medians over scenes:
 
 | method | success | iterations | evals | SDF (×10³) | final $f/f^{\ast}$ | max turn | scenes with folds |
 |---|---|---|---|---|---|---|---|
