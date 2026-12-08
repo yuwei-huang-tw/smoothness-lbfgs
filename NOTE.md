@@ -145,7 +145,7 @@ With $M=H_s$, $M^{-1}H=I+M^{-1}H_o$, and $H_o$ is supported on the active waypoi
 | start $x_0$ | 22 | $-160\dots333$ | 9 | 97 / 8 / 11 |
 | solution $x^{\ast}$ | 3 | $4.0\times10^{-4}\dots322$ | 0 | 113 / 3 / 0 |
 
-At the solution $\mathrm{cond}(H)=8.1\times10^{5}$ and $\mathrm{cond}(H_s)=2.0\times10^{6}$, while 113 of 116 eigenvalues of $M^{-1}H$ lie in $[0.5,2]$ (median 1.00) and exactly 3 outliers remain, one per active waypoint. At the start there are 22 active waypoints and 19 outliers, more than a memory of 4 can hold, and the Hessian is indefinite; this is where a short memory has to work hardest. Plain L-BFGS must instead resolve a spectrum from $1.6\times10^{-4}$ to $3.2\times10^{2}$ with the same few pairs.
+At the solution $\mathrm{cond}(H)=8.1\times10^{5}$ and $\mathrm{cond}(H_s)=2.0\times10^{6}$, while 113 of 116 eigenvalues of $M^{-1}H$ lie in $[0.5,2]$ (median 1.00) and exactly 3 outliers remain, one per active waypoint. The preconditioner therefore turns a spectrum spread over six orders of magnitude, which plain L-BFGS would have to resolve with a few pairs, into a bulk at 1 plus a handful of outliers that a short memory can capture. The number of outliers follows the active set. At the start there are 22 active waypoints and 19 outliers of $M^{-1}H$ (more than $m=4$ pairs can represent, and $H$ is indefinite). Along the preconditioned run the active set shrinks within a few iterations (22, 18, 14, 8, 4 active waypoints at iterations 0, 1, 2, 4, 7, with 19, 14, 11, 6, 6 outliers) and is empty around iteration 10; afterwards 2 to 3 waypoints touch the margin and 3 to 4 outliers remain. The early iterations are where the memory is stretched; they are also few.
 
 ![Spectra at the solution](results/fig_e7_spectra.png)
 
