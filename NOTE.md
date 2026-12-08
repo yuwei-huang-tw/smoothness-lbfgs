@@ -50,9 +50,9 @@ The obstacle term is often available only as values and gradients (a neural fiel
 A 2-D path has $N$ waypoints $p_0,\dots,p_{N-1}$; the endpoints are fixed and the $n=2(N-2)$ interior coordinates form the vector $x$. The cost is $f=f_s+f_o$ with
 
 $$
-f_s=\tfrac12 w_{\rm acc}\sum_i\lVert p_{i+1}-2p_i+p_{i-1}\rVert^2\;\Big(+\tfrac12 w_{\rm vel}\sum_i\lVert p_{i+1}-p_i\rVert^2\Big),
+f_s=\tfrac12 w_{\rm acc}\sum_i\lVert p_{i+1}-2p_i+p_{i-1}\rVert^2 + \tfrac12 w_{\rm vel}\sum_i\lVert p_{i+1}-p_i\rVert^2,
 \qquad
-f_o=\tfrac12 w_{\rm obs}\sum_i\max\big(0,\;\delta-\phi(p_i)\big)^2 ,
+f_o=\tfrac12 w_{\rm obs}\sum_i\max\big(0, \delta-\phi(p_i)\big)^2 ,
 $$
 
 where $\phi$ is the SDF and $\delta$ the margin. A jerk-squared variant replaces the second difference by the third difference.
@@ -83,9 +83,9 @@ with both ends fixed and the acceleration-squared penalty $\tfrac12 w\sum_i\lVer
 
 | point | force |
 |---|---|
-| left neighbour | $(+1, -2)\;w s$ |
-| corner | $(-2, +4)\;w s$ |
-| upper neighbour | $(+1, -2)\;w s$ |
+| left neighbour | $(+1, -2) w s$ |
+| corner | $(-2, +4) w s$ |
+| upper neighbour | $(+1, -2) w s$ |
 
 The corner is pulled up and to the left, which pulls the horizontal chain upward, while its neighbours are pushed the opposite way, downward. The moved neighbours create second differences of opposite sign at their own neighbours, and each gradient evaluation can pass the alternating push-down / pull-up pattern on by only one stencil width (the rows of the Hessian are $(1,-4,6,-4,1)$). The result is a wave that runs away from the corner along both chains. A jerk-squared penalty spreads the same initial force over five points, $(-1,+4,-6,+4,-1)\times(+1,-2) ws$. Both force patterns were checked numerically on the 60-point path of Section 6.7.
 
